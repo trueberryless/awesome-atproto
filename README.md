@@ -123,7 +123,7 @@ Official and community-maintained client libraries for building applications acr
 - [jcalabro/shrike](https://github.com/jcalabro/shrike) - AT Protocol Library for Rust
 - [jediwright/local-first-social-native](https://github.com/jediwright/local-first-social-native) - Native iOS/Android client for a local-first social network: Rust core on Automerge + Keyhive, UniFFI, SwiftUI/Compose, atproto identity.
 - [mike10010100/skyauth](https://github.com/mike10010100/skyauth) - Pure safe Rust (#![forbid(unsafe_code)]) AT Protocol OAuth 2.1 client library with RFC 9449 DPoP, RFC 9126 PAR, RFC 7636 PKCE & formal mathematical verification
-- [nao1215/social-terminal-clients](https://github.com/nao1215/social-terminal-clients) - Unofficial terminal clients for Bluesky (bsky), Misskey (msky), Mastodon (mstdn) and Nostr (nstr): full-screen clients and commands that show pictures and videos in the terminal (kitty graphics, si...
+- [nao1215/social-terminal-clients](https://github.com/nao1215/social-terminal-clients) - Bluesky, Misskey, Mastodon and Nostr clients for the terminal, with pictures and videos inline
 - [ngerakines/atproto-rs](https://github.com/ngerakines/atproto-rs) - A suite of libraries, tools, and daemons for atproto.
 - [nickmorell/bifrost](https://github.com/nickmorell/bifrost) - A native desktop client for Bluesky and the AT Protocol, written in Rust with iced. Fast, private and free on Windows, macOS and Linux, with no telemetry and every outside integration off by default.
 - [skydeval/farsight](https://github.com/skydeval/farsight) - A self-hosted index of public block records on the AT Protocol network, with an API
