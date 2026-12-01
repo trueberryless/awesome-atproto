@@ -121,7 +121,7 @@ Official and community-maintained client libraries for building applications acr
 - [at-microcosm/microcosm-rs](https://github.com/at-microcosm/microcosm-rs) - Rust atproto crates and services for microcosm
 - [FormerLab/pgsky](https://github.com/FormerLab/pgsky) - An AT Protocol / Bluesky client implemented as a PostgreSQL extension. The database is the application
 - [jcalabro/shrike](https://github.com/jcalabro/shrike) - AT Protocol Library for Rust
-- [jediwright/local-first-social-native](https://github.com/jediwright/local-first-social-native) - Native iOS/Android client for a local-first social network: Rust core on Automerge + Keyhive, UniFFI, SwiftUI/Compose, atproto identity.
+- [joshlacal/Petrel](https://github.com/joshlacal/Petrel) - Swift library for the ATProtocol and Bluesky, generated from Lexicons
 - [mike10010100/skyauth](https://github.com/mike10010100/skyauth) - Pure safe Rust (#![forbid(unsafe_code)]) AT Protocol OAuth 2.1 client library with RFC 9449 DPoP, RFC 9126 PAR, RFC 7636 PKCE & formal mathematical verification
 - [nao1215/social-terminal-clients](https://github.com/nao1215/social-terminal-clients) - Bluesky, Misskey, Mastodon and Nostr clients for the terminal, with pictures and videos inline
 - [ngerakines/atproto-rs](https://github.com/ngerakines/atproto-rs) - A suite of libraries, tools, and daemons for atproto.
@@ -342,7 +342,7 @@ A diverse ecosystem of social clients, utilities, games, and platforms built on 
 - [BookHive](https://bookhive.buzz) - The social platform for book lovers
 - [Boost Blue](https://boostblue.bsky.social) - Boost your Bluesky experience
 - [Cartes.app](https://cartes.app) - Open source map with AT place reviews
-- [Colibri](https://colibri.social) - Colibri is an open source chat platform built on the ATprotocol for communities big and small.
+- [Colibri](https://colibri.social) - Call, chat, and hang out on a platform built for you!
 - [favs.blue](https://favs.blue) - See any Bluesky account's most popular posts.
 - [Flux](https://fluxapp.blue) - A calm, beautiful Bluesky client app for iOS
 - [GainForest](https://gainforest.earth) - Protecting and restoring Earth's forests with transparent conservation data.
