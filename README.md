@@ -121,7 +121,7 @@ Official and community-maintained client libraries for building applications acr
 - [at-microcosm/microcosm-rs](https://github.com/at-microcosm/microcosm-rs) - Rust atproto crates and services for microcosm
 - [FormerLab/pgsky](https://github.com/FormerLab/pgsky) - An AT Protocol / Bluesky client implemented as a PostgreSQL extension. The database is the application
 - [jcalabro/shrike](https://github.com/jcalabro/shrike) - AT Protocol Library for Rust
-- [joshlacal/Petrel](https://github.com/joshlacal/Petrel) - Swift library for the ATProtocol and Bluesky, generated from Lexicons
+- [joshlacal/Petrel](https://github.com/joshlacal/Petrel) - An AT Protocol SDK, generated from Lexicons. Swift, Kotlin, and Rust backed by a multi-language Python generator.
 - [mike10010100/skyauth](https://github.com/mike10010100/skyauth) - Pure safe Rust (#![forbid(unsafe_code)]) AT Protocol OAuth 2.1 client library with RFC 9449 DPoP, RFC 9126 PAR, RFC 7636 PKCE & formal mathematical verification
 - [nao1215/social-terminal-clients](https://github.com/nao1215/social-terminal-clients) - Bluesky, Misskey, Mastodon and Nostr clients for the terminal, with pictures and videos inline
 - [ngerakines/atproto-rs](https://github.com/ngerakines/atproto-rs) - A suite of libraries, tools, and daemons for atproto.
