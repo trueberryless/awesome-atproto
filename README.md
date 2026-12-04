@@ -294,6 +294,7 @@ A diverse ecosystem of social clients, utilities, games, and platforms built on 
 
 - [AT Mot](https://atmot.herve.bzh) - Guess the 5-letter word in 6 tries!
 - [at://2048](https://2048.blue) - 2048 on the AT Protocol. Your games, your data, your AT Protocol.
+- [ATPcraft](https://atpcraft.at) - ATPcraft Project is a minecraft server with ATProto integration
 - [math.r](https://mathr.app) - Mathr is a brain building game to improve your math calculation skills. Practice arithmetic and level up!
 - [Puzzmo](https://puzzmo.com) - The new place for thoughtful puzzles.
 
@@ -360,6 +361,7 @@ A diverse ecosystem of social clients, utilities, games, and platforms built on 
 - [Semble](https://semble.so) - Social knowledge network for your research trails
 - [Squire](https://squire.guide) - the task-sorting assistant for the modern adventuring knight
 - [Stream.place](https://stream.place) - Open Source Livestreaming on the AT Protocol
+- [tenna.party](https://tenna.party) - A fork of Witchsky with the good stuff.
 - [Tracker - Manager for Bluesky](https://blueskytracker.app) - Track & Manage in real time your network. The must have companion app for Bluesky.
 - [Winesky](https://winesky.app) - Your personal AI sommelier and wine cellar manager.
 - [Witchsky](https://witchsky.app) - Bluesky app with some witchin' additions 💫
