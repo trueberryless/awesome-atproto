@@ -210,7 +210,7 @@ Resources and implementations for running your own Personal Data Server (PDS), R
 - [flo-bit/blento](https://github.com/flo-bit/blento) - your bento style website with data hosted on your bluesky PDS, svelte/tailwind
 - [haileyok/cocoon](https://github.com/haileyok/cocoon) - An ATProtocol PDS (Personal Data Server) written in Go with  a SQLite block and blob store
 - [itaru2622/bluesky-selfhost-env](https://github.com/itaru2622/bluesky-selfhost-env) - bluesky self-hosting tool for easy deploy in anywhere.
-- [knotbin/airport](https://github.com/knotbin/airport) - The first ever AT Protocol PDS Migrator
+- [jazware/vlpds](https://github.com/jazware/vlpds) - Very Large PDS, a world-scale, incredibly efficient, incredibly resilient, atproto personal data server
   <!-- AUTOGENERATION_END: infrastructure -->
 
 ## 🌊 Firehose & Data Indexing
@@ -336,6 +336,7 @@ A diverse ecosystem of social clients, utilities, games, and platforms built on 
 
 - [Anisota](https://anisota.net) - A radical yet peaceful user interface for Bluesky, ATProto, and ATmosphere-based social media
 - [Ask Everything](https://askeverything.app) - Ask, answer, & explore questions about everything.
+- [atmo.rsvp](https://atmo.rsvp) - Events for the open social web
 - [atpr.to](https://atpr.to) - AT Protocol URL shortener — links stored in your own PDS.
 - [ATStore](https://atstore.fyi) - Find your next favorite app.
 - [Beacon Bits](https://beaconbits.app) - Put your posts on the map
