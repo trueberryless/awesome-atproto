@@ -77,11 +77,11 @@ Official and community-maintained client libraries for building applications acr
 - [harveyrandall/bsky-cli](https://github.com/harveyrandall/bsky-cli) - A command-line client for Bluesky
 - [lucid-softworks/akari](https://github.com/lucid-softworks/akari) - an atproto client for ios, android, and web — the next version of akari.blue
 - [nDimensional/atproto-oauth-client-cloudflare-workers](https://github.com/nDimensional/atproto-oauth-client-cloudflare-workers) - ATProto OAuth Client for Cloudflare Workers
+- [Nester-xyz/Connectsky](https://github.com/Nester-xyz/Connectsky) - Connectsky is a chrome extension based Bluesky / AT Proto Client with its own accessibilities!
 - [opencoredev/social-sdk](https://github.com/opencoredev/social-sdk) - Typed TypeScript SDK for direct and managed social platform integrations, with capability checks, explicit outcomes, and deterministic testing.
 - [pirhoo/trotsky](https://github.com/pirhoo/trotsky) - 🔨 A type-safe Javascript library to build automation at the top of ATProto/Bluesky API.
 - [seanvelasco/usky.app](https://github.com/seanvelasco/usky.app) - Web client for Bluesky using Solid.js
 - [socialdept/protobroker](https://github.com/socialdept/protobroker) - Run confidential AT Protocol OAuth clients on local domains without a tunnel
-- [sprksocial/atp](https://github.com/sprksocial/atp) - Suite of AT Protocol TypeScript libraries built on web standards
 - [trueberryless/awesome-atproto](https://github.com/trueberryless/awesome-atproto) - A curated, auto-updating list of awesome resources, apps, libraries, and developer tools for the AT Protocol (atproto).
   <!-- AUTOGENERATION_END: sdks_ts -->
 
@@ -121,7 +121,7 @@ Official and community-maintained client libraries for building applications acr
 - [at-microcosm/microcosm-rs](https://github.com/at-microcosm/microcosm-rs) - Rust atproto crates and services for microcosm
 - [FormerLab/pgsky](https://github.com/FormerLab/pgsky) - An AT Protocol / Bluesky client implemented as a PostgreSQL extension. The database is the application
 - [jcalabro/shrike](https://github.com/jcalabro/shrike) - AT Protocol Library for Rust
-- [joshlacal/Petrel](https://github.com/joshlacal/Petrel) - An AT Protocol SDK, generated from Lexicons. Swift, Kotlin, and Rust backed by a multi-language Python generator.
+- [jediwright/local-first-social-native](https://github.com/jediwright/local-first-social-native) - Native iOS/Android client for a local-first social network: Rust core on Automerge + Keyhive, UniFFI, SwiftUI/Compose, atproto identity.
 - [mike10010100/skyauth](https://github.com/mike10010100/skyauth) - Pure safe Rust (#![forbid(unsafe_code)]) AT Protocol OAuth 2.1 client library with RFC 9449 DPoP, RFC 9126 PAR, RFC 7636 PKCE & formal mathematical verification
 - [nao1215/social-terminal-clients](https://github.com/nao1215/social-terminal-clients) - Bluesky, Misskey, Mastodon and Nostr clients for the terminal, with pictures and videos inline
 - [ngerakines/atproto-rs](https://github.com/ngerakines/atproto-rs) - A suite of libraries, tools, and daemons for atproto.
@@ -210,7 +210,7 @@ Resources and implementations for running your own Personal Data Server (PDS), R
 - [flo-bit/blento](https://github.com/flo-bit/blento) - your bento style website with data hosted on your bluesky PDS, svelte/tailwind
 - [haileyok/cocoon](https://github.com/haileyok/cocoon) - An ATProtocol PDS (Personal Data Server) written in Go with  a SQLite block and blob store
 - [itaru2622/bluesky-selfhost-env](https://github.com/itaru2622/bluesky-selfhost-env) - bluesky self-hosting tool for easy deploy in anywhere.
-- [jazware/vlpds](https://github.com/jazware/vlpds) - Very Large PDS, a world-scale, incredibly efficient, incredibly resilient, atproto personal data server
+- [knotbin/airport](https://github.com/knotbin/airport) - The first ever AT Protocol PDS Migrator
   <!-- AUTOGENERATION_END: infrastructure -->
 
 ## 🌊 Firehose & Data Indexing
