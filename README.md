@@ -77,11 +77,11 @@ Official and community-maintained client libraries for building applications acr
 - [harveyrandall/bsky-cli](https://github.com/harveyrandall/bsky-cli) - A command-line client for Bluesky
 - [lucid-softworks/akari](https://github.com/lucid-softworks/akari) - an atproto client for ios, android, and web — the next version of akari.blue
 - [nDimensional/atproto-oauth-client-cloudflare-workers](https://github.com/nDimensional/atproto-oauth-client-cloudflare-workers) - ATProto OAuth Client for Cloudflare Workers
-- [Nester-xyz/Connectsky](https://github.com/Nester-xyz/Connectsky) - Connectsky is a chrome extension based Bluesky / AT Proto Client with its own accessibilities!
 - [opencoredev/social-sdk](https://github.com/opencoredev/social-sdk) - Typed TypeScript SDK for direct and managed social platform integrations, with capability checks, explicit outcomes, and deterministic testing.
 - [pirhoo/trotsky](https://github.com/pirhoo/trotsky) - 🔨 A type-safe Javascript library to build automation at the top of ATProto/Bluesky API.
 - [seanvelasco/usky.app](https://github.com/seanvelasco/usky.app) - Web client for Bluesky using Solid.js
 - [socialdept/protobroker](https://github.com/socialdept/protobroker) - Run confidential AT Protocol OAuth clients on local domains without a tunnel
+- [sprksocial/atp](https://github.com/sprksocial/atp) - Suite of AT Protocol TypeScript libraries built on web standards
 - [trueberryless/awesome-atproto](https://github.com/trueberryless/awesome-atproto) - A curated, auto-updating list of awesome resources, apps, libraries, and developer tools for the AT Protocol (atproto).
   <!-- AUTOGENERATION_END: sdks_ts -->
 
@@ -186,11 +186,11 @@ Lexicons are the schema language of the AT Protocol (similar to OpenAPI for a fe
   <!-- AUTOGENERATION_START: lexicons -->
 - [danielroe/airspace](https://github.com/danielroe/airspace) - The database you already have.
 - [david-engelmann/atproto](https://github.com/david-engelmann/atproto) - Typed OCaml client for the AT Protocol, the open protocol behind Bluesky. opam install atproto
+- [ewanc26/malachite](https://github.com/ewanc26/malachite) - Malachite is a tool to import your Last.fm and Spotify listening history to the AT Protocol network using the `fm.teal.alpha.feed.play` lexicon.
 - [lexicon-community/lexicon](https://github.com/lexicon-community/lexicon) - An ATProtocol community Lexicon
 - [marukun712/stellar](https://github.com/marukun712/stellar) - Stellarは、Blueskyの投稿に対して簡易的な絵文字リアクションを付けるための、シンプルなLexicon・仕様群です。
 - [MasterJ93/ATProtoKit](https://github.com/MasterJ93/ATProtoKit) - A straightforward solution for using the AT Protocol and Bluesky, written in Swift.
 - [rdmurphy/atproto-openapi-types](https://github.com/rdmurphy/atproto-openapi-types) - OpenAPI types for the AT Protocol generated according to the AT Protocol Specification by converting/translating the lexicon specs into OpenAPI types.
-- [sprksocial/server](https://github.com/sprksocial/server) - Spark Social AppView Server
 - [tylersayshi/prototypey](https://github.com/tylersayshi/prototypey) - atproto lexicon typescript toolkit
   <!-- AUTOGENERATION_END: lexicons -->
 
@@ -268,7 +268,6 @@ A diverse ecosystem of social clients, utilities, games, and platforms built on 
 ### Community
 
 - [ATlas](https://atls.city) - Bringing the ATmosphere together
-- [Blacksky](https://blackskyweb.xyz) - Decentralized social media built for community power, culture, and collective freedom.
 - [lichen.wiki](https://lichen.wiki) - Collaborative knowledge platform on AT Proto
 - [Postgame](https://postgame.at) - Track the video games you play
 
