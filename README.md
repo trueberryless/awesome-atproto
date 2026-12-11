@@ -54,6 +54,8 @@ Ready-to-use boilerplates and reference implementations to kickstart your next A
 
 - [bluesky-social/feed-generator](https://github.com/bluesky-social/feed-generator) - Official TS starter for building custom algorithmic feeds.
   <!-- AUTOGENERATION_START: starter_kits -->
+- [blueskydotbot/bot-template-python](https://github.com/blueskydotbot/bot-template-python) - Start a Bluesky bot in Python with an offline preview, app-password sign-in, and a reusable posting workflow.
+- [blueskydotbot/bot-template-typescript](https://github.com/blueskydotbot/bot-template-typescript) - A TypeScript starter for building a Bluesky bot, with an offline preview and a sample posting workflow.
 - [FiloSottile/bsky-backup-template](https://github.com/FiloSottile/bsky-backup-template) - Template repository for setting up a new ATProto repository backup using GitHub Actions.
 - [indicaindependent/dispatch-line](https://github.com/indicaindependent/dispatch-line) - Autonomous prose-first one-post-a-day architecture for Bluesky — a daily self-contained conversation-starter that coins a named concept, built on measured engagement data (no engagement-bait styling).
 - [pirmax/bluesky-oauth-nextjs](https://github.com/pirmax/bluesky-oauth-nextjs) - Full-stack boilerplate for Bluesky (AT Protocol) OAuth sign-in with Next.js, Prisma, PostgreSQL and iron-session. Clone, configure, sign in.
@@ -268,6 +270,7 @@ A diverse ecosystem of social clients, utilities, games, and platforms built on 
 ### Community
 
 - [ATlas](https://atls.city) - Bringing the ATmosphere together
+- [Blacksky](https://blackskyweb.xyz) - Decentralized social media built for community power, culture, and collective freedom.
 - [lichen.wiki](https://lichen.wiki) - Collaborative knowledge platform on AT Proto
 - [Postgame](https://postgame.at) - Track the video games you play
 
