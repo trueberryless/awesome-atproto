@@ -61,7 +61,6 @@ Ready-to-use boilerplates and reference implementations to kickstart your next A
 - [pirmax/bluesky-oauth-nextjs](https://github.com/pirmax/bluesky-oauth-nextjs) - Full-stack boilerplate for Bluesky (AT Protocol) OAuth sign-in with Next.js, Prisma, PostgreSQL and iron-session. Clone, configure, sign in.
 - [rdmurphy/atproto-starter-kit-deno](https://github.com/rdmurphy/atproto-starter-kit-deno) - A basic setup for interacting with Bluesky via ATProtocol written in TypeScript and Deno.
 - [Spirallex/rust-pds-cloudflare](https://github.com/Spirallex/rust-pds-cloudflare) - GitHub template: deploy a Rust AT Protocol PDS (stelyph-core) to Cloudflare Workers.
-- [xXVampiricShadowXx/bsky-news-feed-bot](https://github.com/xXVampiricShadowXx/bsky-news-feed-bot) - Auto-post world news from public-service & non-profit newsrooms to Bluesky - with correct credit on every post. Local dashboard, Docker, one-click starter pack.
   <!-- AUTOGENERATION_END: starter_kits -->
 
 ## 💻 SDKs & Libraries
@@ -212,7 +211,7 @@ Resources and implementations for running your own Personal Data Server (PDS), R
 - [flo-bit/blento](https://github.com/flo-bit/blento) - your bento style website with data hosted on your bluesky PDS, svelte/tailwind
 - [haileyok/cocoon](https://github.com/haileyok/cocoon) - An ATProtocol PDS (Personal Data Server) written in Go with  a SQLite block and blob store
 - [itaru2622/bluesky-selfhost-env](https://github.com/itaru2622/bluesky-selfhost-env) - bluesky self-hosting tool for easy deploy in anywhere.
-- [knotbin/airport](https://github.com/knotbin/airport) - The first ever AT Protocol PDS Migrator
+- [jazware/vlpds](https://github.com/jazware/vlpds) - Very Large PDS, a world-scale, incredibly efficient, incredibly resilient, atproto personal data server
   <!-- AUTOGENERATION_END: infrastructure -->
 
 ## 🌊 Firehose & Data Indexing
@@ -320,6 +319,12 @@ A diverse ecosystem of social clients, utilities, games, and platforms built on 
 - [Grain](https://grain.social) - Photography focused photo sharing platform
 - [Zeens](https://zeens.app) - A photography community built on ATProtocol.
 
+### Productivity
+
+- [Aturi](https://aturi.to) - Switch clients, share universal links, browse any PDS.
+- [PDS MOOver](https://pds.dad) - ATProto tools for PDS migrations and backups
+- [Squire](https://squire.guide) - the task-sorting assistant for the modern adventuring knight
+
 ### Publishing
 
 - [Leaflet](https://leaflet.pub) - Read and publish on the Atmosphere — social blogs, one-off posts, and more
@@ -336,8 +341,10 @@ A diverse ecosystem of social clients, utilities, games, and platforms built on 
 
 ### Other
 
+- [Aether OS](https://aetheros.computer) - A desktop environment for the AT Protocol. 42+ apps running in your browser, your data stays on your PDS.
 - [Anisota](https://anisota.net) - A radical yet peaceful user interface for Bluesky, ATProto, and ATmosphere-based social media
 - [Ask Everything](https://askeverything.app) - Ask, answer, & explore questions about everything.
+- [AT Protocol Explorer](https://atproto.at) - Browse. Edit. Search. Preview. Stream. Download. And more.
 - [atmo.rsvp](https://atmo.rsvp) - Events for the open social web
 - [atpr.to](https://atpr.to) - AT Protocol URL shortener — links stored in your own PDS.
 - [ATStore](https://atstore.fyi) - Find your next favorite app.
@@ -358,11 +365,9 @@ A diverse ecosystem of social clients, utilities, games, and platforms built on 
 - [Nagi](https://suibari.com) - A social media platform where you can freely share your thoughts without worrying about like counts or follower numbers.
 - [Open Market](https://openmkt.app) - Browse local listings on Open Market. Find great deals on items for sale in your area without fees or middlemen.
 - [pckt.blog](https://pckt.blog) - A distraction-free space to write and share your story. Just you, and your words.
-- [PDS MOOver](https://pds.dad) - ATProto tools for PDS migrations and backups
 - [PDSls](https://pds.ls) - Browse the public data on atproto
 - [plyr.fm](https://plyr.fm) - audio streaming app
 - [Semble](https://semble.so) - Social knowledge network for your research trails
-- [Squire](https://squire.guide) - the task-sorting assistant for the modern adventuring knight
 - [Stream.place](https://stream.place) - Open Source Livestreaming on the AT Protocol
 - [tenna.party](https://tenna.party) - A fork of Witchsky with the good stuff.
 - [Tracker - Manager for Bluesky](https://blueskytracker.app) - Track & Manage in real time your network. The must have companion app for Bluesky.
