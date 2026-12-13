@@ -272,6 +272,7 @@ A diverse ecosystem of social clients, utilities, games, and platforms built on 
 - [Blacksky](https://blackskyweb.xyz) - Decentralized social media built for community power, culture, and collective freedom.
 - [lichen.wiki](https://lichen.wiki) - Collaborative knowledge platform on AT Proto
 - [Postgame](https://postgame.at) - Track the video games you play
+- [TableCrew](https://tablecrew.app) - Track your board games and plays with your friends
 
 ### Creative
 
@@ -352,6 +353,7 @@ A diverse ecosystem of social clients, utilities, games, and platforms built on 
 - [BlamPow](https://blampow.com) - Make and read comics. Simple by design.
 - [BookHive](https://bookhive.buzz) - The social platform for book lovers
 - [Boost Blue](https://boostblue.bsky.social) - Boost your Bluesky experience
+- [bskycheck](https://bskycheck.com) - Live Bluesky stats, trends and free account tools
 - [Cartes.app](https://cartes.app) - Open source map with AT place reviews
 - [Colibri](https://colibri.social) - Call, chat, and hang out on a platform built for you!
 - [favs.blue](https://favs.blue) - See any Bluesky account's most popular posts.
