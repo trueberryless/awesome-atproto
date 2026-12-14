@@ -187,11 +187,11 @@ Lexicons are the schema language of the AT Protocol (similar to OpenAPI for a fe
   <!-- AUTOGENERATION_START: lexicons -->
 - [danielroe/airspace](https://github.com/danielroe/airspace) - The database you already have.
 - [david-engelmann/atproto](https://github.com/david-engelmann/atproto) - Typed OCaml client for the AT Protocol, the open protocol behind Bluesky. opam install atproto
-- [ewanc26/malachite](https://github.com/ewanc26/malachite) - Malachite is a tool to import your Last.fm and Spotify listening history to the AT Protocol network using the `fm.teal.alpha.feed.play` lexicon.
 - [lexicon-community/lexicon](https://github.com/lexicon-community/lexicon) - An ATProtocol community Lexicon
 - [marukun712/stellar](https://github.com/marukun712/stellar) - Stellarは、Blueskyの投稿に対して簡易的な絵文字リアクションを付けるための、シンプルなLexicon・仕様群です。
 - [MasterJ93/ATProtoKit](https://github.com/MasterJ93/ATProtoKit) - A straightforward solution for using the AT Protocol and Bluesky, written in Swift.
 - [rdmurphy/atproto-openapi-types](https://github.com/rdmurphy/atproto-openapi-types) - OpenAPI types for the AT Protocol generated according to the AT Protocol Specification by converting/translating the lexicon specs into OpenAPI types.
+- [sprksocial/server](https://github.com/sprksocial/server) - Spark Social AppView Server
 - [tylersayshi/prototypey](https://github.com/tylersayshi/prototypey) - atproto lexicon typescript toolkit
   <!-- AUTOGENERATION_END: lexicons -->
 
