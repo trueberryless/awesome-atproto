@@ -298,6 +298,7 @@ A diverse ecosystem of social clients, utilities, games, and platforms built on 
 - [ATPcraft](https://atpcraft.at) - ATPcraft Project is a minecraft server with ATProto integration
 - [math.r](https://mathr.app) - Mathr is a brain building game to improve your math calculation skills. Practice arithmetic and level up!
 - [Puzzmo](https://puzzmo.com) - The new place for thoughtful puzzles.
+- [Skyrdle](https://skyrdle.com) - Daily word puzzle on AT Protocol.
 
 ### News
 
