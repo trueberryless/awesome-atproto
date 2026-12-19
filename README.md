@@ -337,7 +337,6 @@ A diverse ecosystem of social clients, utilities, games, and platforms built on 
 
 - [Bridgy Fed](https://ap.brid.gy) - Bridging the new social internet
 - [Flushes](https://flushes.app) - The world's first decentralized social media app for sharing the most universal human experience.
-- [Spark](https://sprk.so) - Real Moments, Shared Together
 - [You & Me](https://youandme.at) - Connect with people around you on the AT Protocol.
 
 ### Other
