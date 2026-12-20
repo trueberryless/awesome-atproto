@@ -325,6 +325,7 @@ A diverse ecosystem of social clients, utilities, games, and platforms built on 
 - [Aturi](https://aturi.to) - Switch clients, share universal links, browse any PDS.
 - [PDS MOOver](https://pds.dad) - ATProto tools for PDS migrations and backups
 - [Squire](https://squire.guide) - the task-sorting assistant for the modern adventuring knight
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### Publishing
 
