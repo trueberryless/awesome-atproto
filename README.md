@@ -330,6 +330,7 @@ A diverse ecosystem of social clients, utilities, games, and platforms built on 
 
 - [Leaflet](https://leaflet.pub) - Read and publish on the Atmosphere — social blogs, one-off posts, and more
 - [Offprint](https://offprint.app) - Publishing infrastructure for the open web.
+- [Standard Reader](https://standard-reader.app) - Fresh writing from the publications you follow, every day.
 - [writizzy](https://writizzy.com) - The web deserves more independent publishing
 
 ### Social
@@ -353,6 +354,7 @@ A diverse ecosystem of social clients, utilities, games, and platforms built on 
 - [BookHive](https://bookhive.buzz) - The social platform for book lovers
 - [Boost Blue](https://boostblue.bsky.social) - Boost your Bluesky experience
 - [bskycheck](https://bskycheck.com) - Live Bluesky stats, trends and free account tools
+- [Cartes.app](https://cartes.app) - Open source map with AT place reviews
 - [Colibri](https://colibri.social) - Call, chat, and hang out on a platform built for you!
 - [favs.blue](https://favs.blue) - See any Bluesky account's most popular posts.
 - [Flux](https://fluxapp.blue) - A calm, beautiful Bluesky client app for iOS
