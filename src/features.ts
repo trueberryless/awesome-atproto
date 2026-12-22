@@ -2,4 +2,6 @@
 export const FEATURES = {
   /** Marks apps by the number of accounts that use them. */
   accountMarkers: false,
+  /** Adds repositories hosted on Tangled. */
+  tangled: false,
 };

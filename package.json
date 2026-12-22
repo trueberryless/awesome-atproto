@@ -12,6 +12,7 @@
     "test": "vitest"
   },
   "dependencies": {
+    "@tangled-org/sdk": "^0.0.2",
     "awesome-awesome": "^0.1.0"
   },
   "devDependencies": {

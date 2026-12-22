@@ -6,6 +6,7 @@ import { rules, sections, SOURCE_IDS } from "./src/sections.ts";
 import { atstore } from "./src/sources/atstore.ts";
 import { GITHUB_THRESHOLDS, githubTopic } from "./src/sources/github.ts";
 import { crates, npmPackages } from "./src/sources/registries.ts";
+import { tangled } from "./src/sources/tangled.ts";
 
 export default defineConfig({
   ...(FEATURES.accountMarkers && {
@@ -29,6 +30,16 @@ export default defineConfig({
     npmPackages(SOURCE_IDS.lexicons, "keywords:lexicon keywords:atproto"),
     crates("crates:atproto", "atproto"),
     crates("crates:bluesky", "bluesky"),
+    ...(FEATURES.tangled
+      ? [
+          tangled("tangled", [
+            "microcosm.blue",
+            "ngerakines.me",
+            "nonbinary.computer",
+            "tangled.org",
+          ]),
+        ]
+      : []),
   ],
   thresholds: GITHUB_THRESHOLDS,
 });
