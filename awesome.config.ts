@@ -1,11 +1,17 @@
 import { defineConfig } from "awesome-awesome";
 
+import { accountInspection, accountMarkers } from "./src/account-markers.ts";
+import { FEATURES } from "./src/features.ts";
 import { rules, sections, SOURCE_IDS } from "./src/sections.ts";
 import { atstore } from "./src/sources/atstore.ts";
 import { GITHUB_THRESHOLDS, githubTopic } from "./src/sources/github.ts";
 import { crates, npmPackages } from "./src/sources/registries.ts";
 
 export default defineConfig({
+  ...(FEATURES.accountMarkers && {
+    inspection: accountInspection,
+    markers: accountMarkers,
+  }),
   name: "Awesome AT Protocol",
   repository: "https://github.com/trueberryless/awesome-atproto",
   rules,
