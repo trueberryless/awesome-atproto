@@ -85,6 +85,8 @@ jobs:
     permissions:
       contents: read
       pull-requests: write
+    outputs:
+      number: ${{ steps.pull-request.outputs.number }}
     steps:
       - name: Checkout Repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -93,6 +95,7 @@ jobs:
           ref: ${{ env.BRANCH }}
 
       - name: Open or Refresh Pull Request
+        id: pull-request
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -104,6 +107,20 @@ jobs:
           number=$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number // empty')
           if [ -z "$number" ]; then
             gh pr create --base main --head "$BRANCH" --title "chore: update list" --body-file "$RUNNER_TEMP/body.md" --label needs-review
+            number=$(gh pr view "$BRANCH" --json number --jq .number)
           else
             gh pr edit "$number" --body-file "$RUNNER_TEMP/body.md" --add-label needs-review
           fi
+          echo "number=$number" >> "$GITHUB_OUTPUT"
+
+  # Pull requests opened with `GITHUB_TOKEN` don't trigger other workflows.
+  review:
+    needs: pull-request
+    permissions:
+      contents: read
+      pull-requests: write
+    uses: ./.github/workflows/review.yaml
+    with:
+      number: ${{ needs.pull-request.outputs.number }}
+    secrets:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
