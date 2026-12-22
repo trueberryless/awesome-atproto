@@ -2,17 +2,26 @@
   "name": "awesome-atproto",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "scripts": {
-    "data:update": "node --env-file-if-exists=.env scripts/index.ts"
+    "awesome": "awesome",
+    "cassettes:record": "node tests/record.ts",
+    "check": "prettier . --check && tsc --noEmit && vitest run && awesome check --offline",
+    "format": "prettier . --write --cache --ignore-unknown",
+    "test": "vitest"
   },
   "dependencies": {
-    "picocolors": "^1.1.1"
+    "@tangled-org/sdk": "^0.0.2",
+    "awesome-awesome": "^0.1.0"
   },
   "devDependencies": {
     "@types/node": "^26.4.0",
-    "typescript": "^7.0.2"
+    "prettier": "^3.9.9",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
   },
+  "packageManager": "pnpm@12.6.0",
   "engines": {
     "node": ">=24"
   }

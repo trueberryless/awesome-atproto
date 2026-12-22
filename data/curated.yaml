@@ -1,0 +1,162 @@
+# See https://github.com/trueberryless/awesome-awesome/blob/main/docs/src/content/docs/data-files.md
+pinned: []
+
+includes:
+  # Learn & Specifications
+  # The homepage would count as the same project as bluesky-social/atproto.
+  - url: https://atproto.com/docs
+    section: learn
+    title: The AT Protocol Official Docs
+    description: The single source of truth for the protocol architecture.
+  - url: https://atproto.com/articles/atproto-for-distsys-engineers
+    section: learn
+    title: Atproto for distributed systems engineers
+    description: A visual breakdown of how servers talk to each other without losing state.
+  - url: https://atproto.com/guides/the-at-stack
+    section: learn
+    title: The AT Stack
+    description: Components of the AT Protocol Stack.
+  - url: https://atproto.com/specs/repository
+    section: learn
+    title: Data Repositories & MSTs
+    description: Readable specification of repositories and the Merkle Search Trees that make account portability possible.
+  - url: https://atproto.com/specs/sync
+    section: learn
+    title: atproto/sync
+    description: How to synchronize data between a PDS and a Relay.
+  - url: https://atproto.com/specs/did
+    section: learn
+    title: atproto/identity
+    description: DID (Decentralized Identifier) implementation details (did:plc and did:web).
+  - url: https://atproto.com/specs/lexicon
+    section: learn
+    title: Lexicon Specification
+    description: The official documentation for the Lexicon schema language.
+
+  # Blogs & Articles
+  - url: https://bsky.social/about/blog
+    section: articles
+    title: Bluesky Blog
+    description: The latest from Bluesky.
+  - url: https://atproto.com/blog
+    section: articles
+    title: ATproto Blog
+    description: News, updates, and insights from the AT Protocol team.
+  - url: https://dholms.leaflet.pub/
+    section: articles
+    title: Daniel's Leaflets
+    description: Blog posts by the head of protocol @ bsky.
+
+  # Starter Kits & Templates
+  - url: https://github.com/bluesky-social/feed-generator
+    section: starters
+    title: bluesky-social/feed-generator
+    description: Official TS starter for building custom algorithmic feeds.
+
+  # Trust & Safety
+  - url: https://github.com/bluesky-social/ozone
+    section: trust-safety
+    title: bluesky-social/ozone
+    description: Official collaborative moderation tool and labeling service for the AT Protocol.
+  - url: https://github.com/blacksky-algorithms/rsky
+    section: trust-safety
+    title: blacksky-algorithms/rsky
+    description: An AT Protocol implementation prioritizing community safety and self-governance, written in Rust.
+
+  # Infrastructure & Self-Hosting
+  - url: https://github.com/bluesky-social/pds
+    section: infrastructure
+    title: bluesky-social/pds
+    description: Official PDS (Personal Data Server) container image, compose file, and documentation.
+  # The README on GitHub would count as the same project as bluesky-social/indigo.
+  - url: https://pkg.go.dev/github.com/bluesky-social/indigo/cmd/relay
+    section: infrastructure
+    title: atproto-relay-node
+    description: Documentation on how to run a full network relay (BGS).
+
+  # Firehose & Indexing
+  - url: https://github.com/bluesky-social/jetstream
+    section: firehose
+    title: bluesky-social/jetstream
+    description: The official, lightweight JSON firehose proxy. Essential for most app developers.
+
+  # Bots & Feed Generators
+  - url: https://skyfeed.app/
+    section: bots-feeds
+    title: SkyFeed
+    description: A powerful UI for visually building your own custom feeds without coding.
+
+  # Identity & Auth
+  - url: https://atproto.com/specs/oauth
+    section: identity
+    title: atproto OAuth Spec
+    description: How to implement 3rd-party logins without handling user passwords.
+  - url: https://atproto.com/guides/identity
+    section: identity
+    title: did:web Setup Guide
+    description: How to use your own domain directly as your network identity.
+  - url: https://github.com/did-method-plc/did-method-plc
+    section: identity
+    title: Plc-Operations-Builder
+    description: Cryptographic tooling for rotating PDS hosting keys in your PLC document.
+  - url: https://web.plc.directory
+    section: identity
+    title: plc.directory
+    description: The official registry and resolution server for did:plc identities, used to map DIDs to their current handles, public keys, and PDS endpoints.
+
+  # Developer Tools & CLIs
+  - url: https://github.com/jazware/atproto.tools
+    section: tools
+    title: jazware/atproto.tools
+    description: A looking glass for the AT Proto Firehose.
+  - url: https://github.com/mary-ext/boat
+    section: tools
+    title: mary-ext/boat
+    description: Handy online tools for AT Protocol.
+
+  # SDKs & Libraries
+  - url: https://github.com/bluesky-social/atproto/tree/main/packages/api
+    section: sdks/typescript
+    title: "@atproto/api"
+    description: Official TypeScript client for interacting with PDS and AppView instances.
+  - url: https://github.com/bluesky-social/atproto/tree/main/packages/oauth/oauth-client-browser
+    section: sdks/typescript
+    title: "@atproto/oauth-client-browser"
+    description: Official library for implementing AT Protocol OAuth in the browser.
+  - url: https://github.com/atrium-rs/atrium
+    section: sdks/rust
+    title: atrium-rs/atrium
+    description: Rust libraries for Bluesky's AT Protocol services.
+  - url: https://github.com/MarshalX/atproto
+    section: sdks/python
+    title: MarshalX/atproto
+    description: Comprehensive, community-led Python SDK (synchronous and asynchronous).
+  - url: https://github.com/bluesky-social/indigo
+    section: sdks/go
+    title: bluesky-social/indigo
+    description: Official Go implementation of atproto (used for the core Relay/PDS).
+  - url: https://ruby.sdk.blue/
+    section: sdks/ruby
+    title: ATproto Ruby SDK
+    description: A set of Ruby gems for interacting with and building on the Bluesky APIs and the AT Protocol.
+
+  # Community
+  - url: https://github.com/bluesky-social/atproto/discussions
+    section: community
+    title: Bluesky Developer GitHub Discussions
+    description: Core protocol decisions and Q&A.
+  - url: https://bsky.app/profile/atproto.com
+    section: community
+    title: "@atproto.com (Bluesky)"
+    description: The official protocol account for announcements.
+  - url: https://fed.brid.gy/
+    section: community
+    title: Fediverse vs Atproto Bridging
+    description: Community forums discussing ActivityPub interoperability.
+
+rejects: []
+
+overrides:
+  # Its packages cover almost every section.
+  https://github.com/bluesky-social/atproto:
+    section: sdks/typescript

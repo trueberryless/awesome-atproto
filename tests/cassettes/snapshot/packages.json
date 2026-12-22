@@ -1,0 +1,2685 @@
+{
+  "@aendra/bluemoji": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": ["react-native"],
+      "publishedAt": "2026-07-10T16:59:51.377Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@alfe.ai/social-mcp": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2026-11-05T01:39:48.401Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@ascorbic/atproto-oauth-provider": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-01-03T18:14:26.589Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@ascorbic/pds": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": ["wrangler"],
+      "publishedAt": "2026-01-03T18:14:27.311Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atcute/germ": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": ["@atcute/lexicons"],
+      "publishedAt": "2026-12-05T15:18:44.362Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atcute/space": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [
+        "@atcute/cid",
+        "@atcute/cbor",
+        "@atcute/crypto",
+        "@atcute/lexicons"
+      ],
+      "publishedAt": "2026-12-20T09:48:49.729Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atcute/space-client": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [
+        "@atcute/client",
+        "@atcute/lexicons",
+        "@atcute/identity-resolver"
+      ],
+      "publishedAt": "2026-12-05T15:19:49.152Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atcute/star": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": ["@atcute/cbor"],
+      "publishedAt": "2026-12-05T15:20:52.224Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atmarket/commerce-lexicons": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2026-10-19T10:06:54.453Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atpkeyserver/client": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-11-09T02:12:05.509Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto-labs/api": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-08-14T13:59:21.644Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto-labs/b64": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-08-14T13:59:21.861Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto-labs/did": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-08-14T13:59:23.040Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto-labs/did-node": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-08-14T13:59:23.584Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto-labs/did-resolver": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-11T18:34:37.635Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto-labs/disposable-polyfill": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-08-14T13:59:24.164Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto-labs/fetch": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-11T18:33:21.164Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto-labs/fetch-dpop": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-08-14T13:59:23.529Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto-labs/fetch-node": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-11T18:34:03.031Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto-labs/handle-resolver": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-11-30T21:20:52.029Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto-labs/handle-resolver-node": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-11T18:34:50.059Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto-labs/html": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-08-14T13:59:24.870Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto-labs/http-util": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-08-14T13:59:25.426Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto-labs/identity-resolver": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-11T18:34:55.017Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto-labs/indexed-db": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-08-14T13:59:25.943Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto-labs/jwk": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-08-14T13:59:26.471Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto-labs/jwk-jose": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-08-14T13:59:26.566Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto-labs/jwk-node": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-08-14T13:59:27.018Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto-labs/jwk-webcrypto": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-08-14T13:59:27.190Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto-labs/oauth-client": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-08-14T13:59:27.575Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto-labs/oauth-client-browser": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-08-14T13:59:28.161Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto-labs/oauth-client-browser-example": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-08-14T13:59:27.782Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto-labs/oauth-client-metadata": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-08-14T13:59:28.341Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto-labs/oauth-client-react-native": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": ["react", "react-native"],
+      "publishedAt": "2026-08-14T13:59:28.970Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto-labs/oauth-provider": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-08-14T13:59:28.702Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto-labs/oauth-provider-client-fqdn": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-08-14T13:59:29.573Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto-labs/oauth-provider-client-uri": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-08-14T13:59:30.190Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto-labs/oauth-provider-replay-memory": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-08-14T13:59:29.281Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto-labs/oauth-provider-replay-redis": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-08-14T13:59:30.879Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto-labs/oauth-server-metadata": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-08-14T13:59:30.030Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto-labs/oauth-server-metadata-resolver": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-08-14T13:59:30.627Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto-labs/opentelemetry-node": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-11-27T18:27:11.824Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto-labs/pipe": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-11-03T18:49:48.799Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto-labs/rollup-plugin-bundle-manifest": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": ["rollup"],
+      "publishedAt": "2026-08-14T13:59:31.262Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto-labs/transformer": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-08-14T13:59:33.382Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto-labs/xrpc-utils": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-17T13:32:47.719Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/api": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-17T13:40:00.069Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/aws": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-17T13:33:06.229Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/bsky": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-18T02:51:43.773Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/bsync": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-17T13:31:37.778Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/car": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-17T13:31:39.741Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/common": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-17T13:30:52.254Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/common-web": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-17T13:30:53.262Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/crypto": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-11-30T21:21:56.820Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/dev-env": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-18T02:51:47.306Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/did": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-11-30T21:25:54.019Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/identity": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-17T13:35:18.615Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/jwk": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-11T18:32:56.703Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/jwk-jose": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-11T18:33:04.571Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/jwk-webcrypto": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-11T18:34:41.734Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/lex": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-17T13:32:13.664Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/lex-builder": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-17T13:31:29.042Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/lex-cbor": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-17T13:31:28.657Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/lex-cli": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-17T13:33:01.284Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/lex-client": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-17T13:33:01.579Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/lex-data": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-17T13:31:43.162Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/lex-document": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-17T13:30:40.164Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/lex-installer": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-17T13:34:48.761Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/lex-json": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-17T13:31:18.987Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/lex-password-session": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-17T13:32:33.697Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/lex-resolver": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-17T13:34:41.122Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/lex-rpc": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-17T13:32:18.105Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/lex-schema": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-17T13:31:49.851Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/lex-server": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-17T13:35:09.792Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/lex-space": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-17T13:33:59.651Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/lexicon": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-17T13:31:35.144Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/lexicon-resolver": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-17T13:35:36.459Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/oauth-client": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-17T13:32:12.121Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/oauth-client-browser": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-17T13:31:38.670Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/oauth-client-browser-example": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2026-11-19T23:49:17.565Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/oauth-client-expo": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [
+        "expo",
+        "core-js",
+        "react-native",
+        "expo-web-browser",
+        "react-native-mmkv",
+        "react-native-url-polyfill"
+      ],
+      "publishedAt": "2026-12-17T13:32:43.651Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/oauth-client-node": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-17T13:32:31.782Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/oauth-provider": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-17T13:32:52.110Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/oauth-provider-api": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-11T18:33:24.519Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/oauth-resolver": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-11T18:35:07.624Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/oauth-scopes": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-11-30T21:19:23.480Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/oauth-types": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-11T18:33:28.763Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/ozone": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-17T13:38:00.196Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/pds": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-17T13:39:52.109Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/repo": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-17T13:31:30.214Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/space": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-17T13:32:55.075Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/star": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-17T13:31:52.204Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/sync": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-17T13:34:43.993Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/syntax": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-11-30T21:19:06.362Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/tap": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-17T13:33:43.450Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/ws-client": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-11-30T21:21:01.305Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/xrpc": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-17T13:34:04.779Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@atproto/xrpc-server": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-17T13:35:24.749Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@attps/aaa": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-05-30T11:08:34.660Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@attpslabs/aaa": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-05-30T10:48:40.304Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@aturi.to/waypoints": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-09-08T17:49:06.675Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@aturi.to/waypoints-react": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": ["lucide-react", "react", "react-dom"],
+      "publishedAt": "2026-09-08T17:47:38.121Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@bernierllc/social-media-content-type-bluesky": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-05-20T04:09:25.147Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@bigmistqke/lexicon-to-valibot": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": ["valibot"],
+      "publishedAt": "2026-01-19T02:28:45.951Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@bigmistqke/typed-lexicons": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-01-19T02:02:07.291Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@bluelines-stream/sdk": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-11T23:21:14.451Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@bluelines-stream/sdk-locales": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-09T22:56:13.535Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@bluesky-social/api": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-10-21T13:30:58.973Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@bluesky-social/aws": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-10-21T09:33:43.122Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@bluesky-social/bsky": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-10-21T09:33:48.654Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@bluesky-social/bsync": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-10-21T09:33:43.588Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@bluesky-social/common": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-10-21T09:33:43.072Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@bluesky-social/common-web": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-10-21T09:33:43.283Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@bluesky-social/crypto": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-07-26T15:56:04.834Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@bluesky-social/dev-env": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2025-10-21T09:33:46.232Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@bluesky-social/did": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-10-21T09:33:43.764Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@bluesky-social/identity": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-10-21T09:33:43.240Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@bluesky-social/jwk": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-10-21T09:33:46.721Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@bluesky-social/jwk-jose": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-10-21T09:33:46.363Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@bluesky-social/jwk-webcrypto": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-10-21T09:33:46.479Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@bluesky-social/lex-cli": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2025-10-21T09:33:43.643Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@bluesky-social/lexicon": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-10-21T09:33:46.963Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@bluesky-social/lexicon-resolver": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-10-21T09:33:46.669Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@bluesky-social/oauth-client": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-10-21T09:33:47.500Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@bluesky-social/oauth-client-browser": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-10-21T09:33:47.195Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@bluesky-social/oauth-client-browser-example": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-10-21T09:33:52.300Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@bluesky-social/oauth-client-expo": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": ["expo", "react-native"],
+      "publishedAt": "2025-10-21T09:33:49.706Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@bluesky-social/oauth-client-node": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-10-21T09:33:49.795Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@bluesky-social/oauth-provider": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-10-21T09:33:51.373Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@bluesky-social/oauth-provider-api": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-10-21T09:33:49.726Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@bluesky-social/oauth-scopes": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-10-21T09:33:50.688Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@bluesky-social/oauth-types": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-10-21T09:33:51.342Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@bluesky-social/ozone": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-10-21T09:34:06.281Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@bluesky-social/pds": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-10-21T09:33:57.964Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@bluesky-social/repo": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-10-21T09:33:53.176Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@bluesky-social/sync": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-10-21T09:33:53.081Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@bluesky-social/syntax": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-10-21T09:33:54.317Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@bluesky-social/xrpc": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-10-21T09:33:54.018Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@bluesky-social/xrpc-server": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-10-21T09:33:55.509Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@bozonx/social-posting-bluesky": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": ["@bozonx/social-posting"],
+      "publishedAt": "2026-08-31T12:58:17.331Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@bsatproto/jwk-webcrypto": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-07-25T15:29:08.028Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@bsatproto/lex-cli": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2025-07-25T15:29:08.584Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@bsatproto/oauth-client": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-07-25T15:29:10.052Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@bsatproto/oauth-client-browser": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-07-25T15:29:09.410Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@bsatproto/oauth-client-browser-example": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-07-25T15:29:12.231Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@bsatproto/oauth-provider-api": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-07-25T15:29:11.373Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@bsatproto/oauth-types": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-07-25T15:29:13.133Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@byjp/atproto-deeplink": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-05-30T17:16:32.468Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@cast42/bluesky-user-cli": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2026-03-06T16:35:45.536Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@clipprjs/lexicons": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-08-21T10:07:21.992Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@cooperation/claim-atproto": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": ["@atproto/api"],
+      "publishedAt": "2026-06-15T23:09:36.651Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@cosmik.network/semble-pds-client": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-02-18T19:16:51.731Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@cproto/did-plc-lib": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-06-15T01:51:56.019Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@did-plc/lib": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-11-27T18:47:56.193Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@dineway-ai/plugin-atproto": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": ["dineway"],
+      "publishedAt": "2026-12-15T10:02:04.470Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@dineway-ai/plugin-embeds": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": ["astro", "dineway"],
+      "publishedAt": "2026-12-15T10:03:03.637Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@dsalvagni/react-bsky-embed": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": ["react", "react-dom"],
+      "publishedAt": "2024-11-09T22:03:32.075Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@enscripr/pass-sdk": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-11-06T21:48:37.179Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@f3liz/mazemaze-api-bluesky": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-06-28T11:50:18.599Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@fediblog/core": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": ["astro"],
+      "publishedAt": "2026-10-16T21:22:27.521Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@fleetmesh/protocols": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-11-21T18:09:53.249Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@fusectore/atproto-pds": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2025-01-15T07:49:31.063Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@gaearon/lex-builder": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-02-13T14:24:27.654Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@gaearon/lex-schema": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-02-13T14:24:12.473Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@getcirrus/oauth-provider": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-01T22:08:01.227Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@getcirrus/pds": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": ["wrangler"],
+      "publishedAt": "2026-12-01T22:08:57.407Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@getcirrus/space-conformance": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-01T22:08:21.390Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@getcirrus/spaces": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-01T22:08:22.089Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@harveyrandall/bsky-cli": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2026-03-30T23:44:31.338Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@iameli/api": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2024-02-25T01:23:42.756Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@iameli/atproto-oauth-client-react-native": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-06-17T05:14:31.756Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@iameli/aws": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2024-02-25T01:23:42.844Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@iameli/bsky": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2024-02-25T01:23:44.515Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@iameli/bsync": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2024-02-25T01:23:42.564Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@iameli/common": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2024-02-25T01:23:42.720Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@iameli/common-web": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2024-02-25T01:23:42.511Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@iameli/crypto": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2024-02-25T01:23:42.238Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@iameli/dev-env": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2024-02-25T01:23:47.845Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@iameli/identity": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2024-02-25T01:23:42.445Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@iameli/lex-cli": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2024-02-25T01:23:45.509Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@iameli/lexicon": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2024-02-25T01:23:46.251Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@iameli/ozone": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2024-02-25T01:23:47.735Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@iameli/pds": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2024-02-25T01:23:49.003Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@iameli/repo": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2024-02-25T01:23:46.935Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@iameli/streamplace": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-06-17T05:31:39.108Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@iameli/syntax": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2024-02-25T01:23:46.328Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@iameli/xrpc": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2024-02-25T01:23:47.016Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@iameli/xrpc-server": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2024-02-25T01:23:47.648Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@iflow-mcp/brianellin-bsky-mcp-server": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2026-03-12T04:53:58.459Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@iflow-mcp/bsky-mcp-server": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-11-19T02:11:01.477Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@iflow-mcp/semioz_bluesky-mcp": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2026-01-07T02:11:44.081Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@juttu/oauth-client-browser": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-02-14T14:19:59.101Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@loom-sdk/app": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": ["effect"],
+      "publishedAt": "2026-12-17T01:27:59.395Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@loom-sdk/atproto": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-17T01:30:16.131Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@loom-sdk/happyview": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-17T01:27:44.900Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@loom-sdk/indexer": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": ["effect"],
+      "publishedAt": "2026-12-17T01:29:20.428Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@markbennett/tang": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2026-02-18T03:41:05.778Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@mikekasprzak/pds": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-06-03T05:32:42.143Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@mseep/bsky-mcp-server": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-04-15T08:06:00.551Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@msonnb/activitypub": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-01-13T15:08:47.183Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@nandithebull/myst-oxa": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-09-08T21:01:51.491Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@nghiaxem/pds": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-08-21T15:41:42.055Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@nichoth/common": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-11-16T19:08:20.231Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@nichoth/repo": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-11-16T20:54:05.972Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@niiifty/atproto-publisher": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-05-06T21:27:59.370Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@nulfrost/create-atproto-app": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2026-02-19T02:11:03.819Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@ohos-ports/atproto-labs-opentelemetry-node": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-09T09:18:39.803Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@olamaelcu/atproto-svelte": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": ["svelte", "@sveltejs/kit", "@tanstack/svelte-query"],
+      "publishedAt": "2026-11-09T04:32:55.431Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@omnisocials/sdk": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-10T23:32:06.418Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@oom/social-comments": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-08-21T08:46:18.191Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@openpets/bluesky": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-03-16T22:08:01.645Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@pds-moover/moover": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-07-16T02:15:44.475Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@pipedream/bluesky": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-06-25T22:12:22.669Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@pipup/atproto": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-10-31T19:27:52.600Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@publicdomainrelay/atlibs": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [
+        "@atproto/jwk-jose",
+        "@atproto/oauth-client-node",
+        "@publicdomainrelay/identlink",
+        "@atproto/oauth-client-browser"
+      ],
+      "publishedAt": "2026-11-14T10:52:19.489Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@publicdomainrelay/atlibs-atirc": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-11-11T10:13:48.055Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@publicdomainrelay/atlibs-code-mode": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": ["@publicdomainrelay/atlibs"],
+      "publishedAt": "2026-11-13T15:41:47.880Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@publicdomainrelay/atlibs-iroh": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": ["@publicdomainrelay/atlibs"],
+      "publishedAt": "2026-11-11T03:43:53.247Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@publicdomainrelay/atlibs-webrtc": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [
+        "@publicdomainrelay/atlibs",
+        "@publicdomainrelay/identlink"
+      ],
+      "publishedAt": "2026-11-11T10:10:52.108Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@quadrature/plugin-atproto": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": ["quadrature"],
+      "publishedAt": "2026-03-31T16:48:09.407Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@quadrature/plugin-embeds": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": ["astro", "quadrature"],
+      "publishedAt": "2026-03-31T16:48:15.185Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@reprun/atproto-api": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-04-28T17:33:25.194Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@robgarrett/bluesky-mcp": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2026-10-15T14:29:23.982Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@rocksky/cli": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2026-11-24T05:18:58.237Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@semihberkay/bluesky-mcp": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2025-05-02T19:50:18.223Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@standard-reader/cli": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2026-11-27T17:24:43.347Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@standard-reader/converter": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-11-27T17:32:08.958Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@standard-reader/renderer-angular": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": ["@angular/core", "@angular/common"],
+      "publishedAt": "2026-11-27T17:24:37.717Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@standard-reader/renderer-core": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-11-27T17:26:03.448Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@standard-reader/renderer-lit": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": ["lit"],
+      "publishedAt": "2026-11-27T17:24:21.777Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@standard-reader/renderer-react": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": ["react", "react-dom"],
+      "publishedAt": "2026-11-27T17:29:18.395Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@standard-reader/renderer-solid": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": ["solid-js"],
+      "publishedAt": "2026-11-27T17:24:52.774Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@standard-reader/renderer-svelte": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": ["svelte"],
+      "publishedAt": "2026-11-27T17:25:26.305Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@standard-reader/renderer-vue": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": ["vue"],
+      "publishedAt": "2026-11-27T17:25:32.397Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@streamplace/atproto-oauth-client-react-native": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-03-11T05:42:08.059Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@tomo-x/pushat": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2025-10-11T13:08:16.294Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@tomo-x/resolvers": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-02-12T20:48:11.955Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@truewire/bluesky": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-09-09T19:36:39.847Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@trybluemoon/aen": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": ["next"],
+      "publishedAt": "2026-09-14T19:48:32.157Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@tynanpurdy/standard-blogroll": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-07T15:28:45.574Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@typelex/cli": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": ["@typelex/emitter"],
+      "publishedAt": "2025-10-14T01:53:16.098Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@typelex/emitter": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": ["@typespec/compiler"],
+      "publishedAt": "2025-10-14T01:52:59.439Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@waow.tech/lore": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [
+        "typebox",
+        "@earendil-works/pi-ai",
+        "@earendil-works/pi-tui",
+        "@earendil-works/pi-coding-agent"
+      ],
+      "publishedAt": "2026-12-20T02:53:51.217Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@weaver.sh/editor-collab": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-01-08T04:36:26.574Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@weaver.sh/editor-core": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-01-08T04:36:20.985Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@weaver.sh/renderer-core": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-01-07T03:27:57.474Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@weaver.sh/renderer-full": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-01-07T03:28:01.131Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@wrenship/cms-registry-client": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-11-12T00:21:34.527Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@wrenship/cms-registry-lexicons": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-11-12T00:20:23.961Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@wrenship/cms-registry-moderation": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-11-12T00:19:57.735Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@zeppelin-social/api": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-09-05T21:34:36.372Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "@zeppelin-social/bsky": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-09-05T21:29:23.620Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "airspace": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [
+        "comark",
+        "@atproto/oauth-client-node",
+        "@atproto/oauth-client-browser"
+      ],
+      "publishedAt": "2026-12-01T00:21:59.234Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "atmometrics": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-13T12:21:49.239Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "atnotary": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2025-10-13T01:00:01.028Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "atproto-mcp": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2026-06-22T15:24:25.177Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "atproto-oauth-client-cloudflare-workers": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-09-25T13:30:47.254Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "atproto-plc": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-11-12T21:46:42.963Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "atproto-react": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": ["react", "react-dom"],
+      "publishedAt": "2023-05-05T22:19:30.747Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "auron": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2025-06-16T19:39:19.267Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "booleo": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-08-08T14:52:05.251Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "broadcast-social": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2025-06-25T04:31:18.563Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "bsky-keyword-watch": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2026-10-23T17:00:27.626Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "bulk-did-hash": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2024-09-09T22:52:19.902Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "coldsky": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-05-26T18:34:30.647Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "create-pds": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2026-11-28T18:17:41.362Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "fake-pds": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-03-20T19:26:44.857Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "ghostoff": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2026-08-07T07:49:55.405Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "ihateposting-mcp": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2026-11-13T14:09:06.522Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "lex-gql-duckdb": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": ["duckdb", "lex-gql"],
+      "publishedAt": "2026-03-15T23:14:00.461Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "lex-gql-sqlite": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": ["lex-gql", "better-sqlite3"],
+      "publishedAt": "2026-03-15T23:14:01.050Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "loup-cli": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2026-06-25T15:17:23.434Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "n8n-nodes-bluesky": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": ["n8n-workflow"],
+      "publishedAt": "2025-10-02T18:00:49.215Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "n8n-nodes-multi-upload-tool": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": ["n8n-workflow"],
+      "publishedAt": "2026-12-08T21:29:46.357Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "paperboatapp": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2026-11-24T12:25:18.172Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "pckt-button": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-05-29T17:17:18.012Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "posta-mcp": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2026-06-22T09:18:28.080Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "postaro": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2026-10-10T02:46:36.900Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "postnext": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-09-08T12:52:32.647Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "postsyncer-cli": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-10T01:04:00.187Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "postwharf": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-14T13:58:21.546Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "quickslice-client-js": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-03-15T23:14:01.667Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "recordpath": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-04-16T21:58:29.793Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "resolve-lexicon": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-10-07T18:41:02.479Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "sendhour": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-17T10:32:55.795Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "social-media-poster": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [
+        "nodemailer",
+        "twitter-api-v2",
+        "@aws-sdk/client-s3"
+      ],
+      "publishedAt": "2026-12-15T01:48:26.343Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "socialrows-bluesky-scraper-mcp": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-19T13:30:07.169Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "someposter": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2026-11-07T11:38:57.523Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "streamplace": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2026-09-23T04:38:29.776Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "tangy-cli": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2026-08-12T09:50:54.129Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "trotsky": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-12-04T21:17:38.962Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "upgrade-pds": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2026-11-28T18:16:40.443Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "vibepost": {
+    "kind": "ok",
+    "value": {
+      "bin": true,
+      "peerDependencies": [],
+      "publishedAt": "2026-12-15T12:56:30.113Z",
+      "status": { "kind": "ok" }
+    }
+  },
+  "web5-api": {
+    "kind": "ok",
+    "value": {
+      "bin": false,
+      "peerDependencies": [],
+      "publishedAt": "2025-11-05T08:24:27.271Z",
+      "status": { "kind": "ok" }
+    }
+  }
+}
