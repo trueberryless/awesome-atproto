@@ -1,0 +1,109 @@
+name: Update
+
+on:
+  schedule:
+    - cron: "0 5 * * 1"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency: update
+
+env:
+  BRANCH: bot/update
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    outputs:
+      code: ${{ steps.update.outputs.code }}
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: true
+          ref: main
+
+      - name: Install pnpm
+        uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+
+      - name: Setup Node.js
+        uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7
+        with:
+          node-version-file: .node-version
+          cache: "pnpm"
+
+      # Holds the size of every source, which reveals incomplete results.
+      - name: Restore Cache
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: .cache
+          key: awesome-${{ github.run_id }}
+          restore-keys: awesome-
+
+      - name: Install Dependencies
+        run: pnpm i --frozen-lockfile
+
+      # Exit code 2 stands for an unsafe run.
+      - name: Update List
+        id: update
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          code=0
+          pnpm awesome update || code=$?
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          [ "$code" = 0 ] || [ "$code" = 2 ]
+          cat .awesome/report.md >> "$GITHUB_STEP_SUMMARY"
+
+      # The skipped lint rule is about the topics and the license of the repository, not the list.
+      - name: Check List
+        run: pnpm awesome check --offline
+
+      - name: Commit and Push Changes
+        env:
+          CODE: ${{ steps.update.outputs.code }}
+        run: |
+          git add README.md CONTRIBUTING.md data/state.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          { echo "chore: update list"; echo; cat .awesome/report.md; } | git commit -F -
+
+          if [ "$CODE" = 0 ]; then
+            git push origin HEAD:refs/heads/main
+          else
+            git push --force origin "HEAD:refs/heads/$BRANCH"
+          fi
+
+  pull-request:
+    needs: update
+    if: needs.update.outputs.code == '2'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+          ref: ${{ env.BRANCH }}
+
+      - name: Open or Refresh Pull Request
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          # Pull requests can't have more than 65536 characters.
+          git log -1 --format=%b > "$RUNNER_TEMP/body.md"
+          truncate -s '<60000' "$RUNNER_TEMP/body.md"
+
+          gh label create needs-review --description "An update that removes many entries" --force
+          number=$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number // empty')
+          if [ -z "$number" ]; then
+            gh pr create --base main --head "$BRANCH" --title "chore: update list" --body-file "$RUNNER_TEMP/body.md" --label needs-review
+          else
+            gh pr edit "$number" --body-file "$RUNNER_TEMP/body.md" --add-label needs-review
+          fi
