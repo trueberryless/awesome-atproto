@@ -1,0 +1,11 @@
+# Generated files
+.awesome/
+.cache/
+CONTRIBUTING.md
+README.md
+data/state.json
+pnpm-lock.yaml
+tests/cassettes/
+
+# The placeholders aren't Markdown
+README.template.md

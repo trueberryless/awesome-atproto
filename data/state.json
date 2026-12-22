@@ -1,0 +1,3558 @@
+[
+  {
+    "id": "atstore:at://did:plc:24kqkpfy6z7avtgu3qg57vvl/fyi.atstore.listing.detail/3mkizzu7lp2a3",
+    "aliases": [
+      "url:flashes.blue"
+    ],
+    "title": "Flashes",
+    "url": "https://flashes.blue",
+    "description": "A Photo & Video App for Bluesky.",
+    "section": "apps/photo",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:2f2ahswozqy4v5lvu676375y/fyi.atstore.listing.detail/3mkduyazhqc6y",
+    "aliases": [
+      "url:sifa.id"
+    ],
+    "title": "Sifa ID",
+    "url": "https://sifa.id",
+    "description": "Professional identity on the AT Protocol.",
+    "section": "apps/personal-page",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:3zzkrrjtsmo7nnwnvhex3auj/fyi.atstore.listing.detail/3mkip5bumt2p5",
+    "aliases": [
+      "url:kipclip.com"
+    ],
+    "title": "kipclip",
+    "url": "https://kipclip.com",
+    "description": "Save and organize your bookmarks. Free, open, and your data stays yours.",
+    "section": "apps/productivity",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:4fdwezqvlw4mu2qwn7wqsmej/fyi.atstore.listing.detail/3mkk4kacxbk3a",
+    "aliases": [
+      "url:blento.app"
+    ],
+    "title": "Blento",
+    "url": "https://blento.app",
+    "description": "Create your own website, the fun way.",
+    "section": "apps/publishing",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:4yvwfwxfz5sney4twepuzdu7/fyi.atstore.listing.detail/3ml2bxdff2kv7",
+    "aliases": [
+      "url:germnetwork.com"
+    ],
+    "title": "Germ Network",
+    "url": "https://germnetwork.com",
+    "description": "Share what you want to, when you need to, on Germ DM.",
+    "section": "apps/social",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:5quuhkmwe2q4k3azfsgg7kdz/fyi.atstore.listing.detail/3mpjcr4d3ycv7",
+    "aliases": [
+      "url:cocore.dev"
+    ],
+    "title": "co/core",
+    "url": "https://cocore.dev",
+    "description": "Cooperative for AI inference — people pooling the Macs they already own to run open models for each other.",
+    "section": "apps/developer",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:6y74tzb6iqeuzuqqxgkizrek/fyi.atstore.listing.detail/3mpweizqdl27k",
+    "aliases": [
+      "url:atpcraft.at"
+    ],
+    "title": "ATPcraft",
+    "url": "https://atpcraft.at",
+    "description": "Project is a minecraft server with ATProto integration.",
+    "section": "apps/games",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:7puq73yz2hkvbcpdhnsze2qw/fyi.atstore.listing.detail/3mkqaxwdkz2mp",
+    "aliases": [
+      "url:wisp.place"
+    ],
+    "title": "wisp.place",
+    "url": "https://wisp.place",
+    "description": "Somewhere to put your stuff. A folder becomes a website.",
+    "section": "apps/developer",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:7qktq2csymlprtxrkgdchy3s/fyi.atstore.listing.detail/3mknwssundkoj",
+    "aliases": [
+      "url:airglow.run"
+    ],
+    "title": "Airglow",
+    "url": "https://airglow.run",
+    "description": "Automations for the AT Protocol.",
+    "section": "apps/developer",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:b63bmauox6z5rbibwrhxrdnw/fyi.atstore.listing.detail/3moebodfjt2oq",
+    "aliases": [
+      "url:atmo.rsvp"
+    ],
+    "title": "atmo.rsvp",
+    "url": "https://atmo.rsvp",
+    "description": "Events for the open social web.",
+    "section": "apps/community",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:bf6hxs2vtvu62fk5wzlvlq3h/fyi.atstore.listing.detail/3mkizlgcrek5z",
+    "aliases": [
+      "url:mathr.app"
+    ],
+    "title": "math.r",
+    "url": "https://mathr.app",
+    "description": "Mathr is a brain building game to improve your math calculation skills. Practice arithmetic and level up!",
+    "section": "apps/games",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:btxrwcaeyodrap5mnjw2fvmz/fyi.atstore.listing.detail/3mkijfr6sts5l",
+    "aliases": [
+      "url:leaflet.pub"
+    ],
+    "title": "Leaflet",
+    "url": "https://leaflet.pub",
+    "description": "Read and publish on the Atmosphere — social blogs, one-off posts, and more.",
+    "section": "apps/publishing",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:cicryqvtis34mphoinyeixmr/fyi.atstore.listing.detail/3mphddi56lcnj",
+    "aliases": [
+      "url:atmot.herve.bzh"
+    ],
+    "title": "AT Mot",
+    "url": "https://atmot.herve.bzh",
+    "description": "Guess the 5-letter word in 6 tries!",
+    "section": "apps/games",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:crwol3wvv2w2lvvognhvd5cm/fyi.atstore.listing.detail/3mkliig3vtkzp",
+    "aliases": [
+      "url:postgame.at"
+    ],
+    "title": "Postgame",
+    "url": "https://postgame.at",
+    "description": "Track the video games you play.",
+    "section": "apps/games",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:cveom2iroj3mt747sd4qqnr2/fyi.atstore.listing.detail/3mkqg5sf3gsde",
+    "aliases": [
+      "url:sprk.so"
+    ],
+    "title": "Spark",
+    "url": "https://sprk.so",
+    "description": "Real Moments, Shared Together.",
+    "section": "apps/audio-video",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:dvy6bdnofdfc4php4s5b457d/fyi.atstore.listing.detail/3mj665r3nip2y",
+    "aliases": [
+      "url:2048.blue"
+    ],
+    "title": "at://2048",
+    "url": "https://2048.blue",
+    "description": "2048 on the AT Protocol. Your games, your data, your AT Protocol.",
+    "section": "apps/games",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:dvy6bdnofdfc4php4s5b457d/fyi.atstore.listing.detail/3mj6666rz2h2t",
+    "aliases": [
+      "url:atproto.at"
+    ],
+    "title": "AT Protocol Explorer",
+    "url": "https://atproto.at",
+    "description": "Browse. Edit. Search. Preview. Stream. Download. And more.",
+    "section": "apps/developer",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:dvy6bdnofdfc4php4s5b457d/fyi.atstore.listing.detail/3mj666glhb72y",
+    "aliases": [
+      "url:ruby.sdk.blue"
+    ],
+    "title": "ATproto Ruby SDK",
+    "url": "https://ruby.sdk.blue",
+    "description": "A set of Ruby gems for interacting with and building on the Bluesky APIs and the AT Protocol.",
+    "section": "sdks/ruby",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:dvy6bdnofdfc4php4s5b457d/fyi.atstore.listing.detail/3mj666y3mfg2f",
+    "aliases": [
+      "url:blacksky.community"
+    ],
+    "title": "Blacksky",
+    "url": "https://blacksky.community",
+    "description": "Decentralized social media built for community power, culture, and collective freedom.",
+    "section": "apps/community",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:dvy6bdnofdfc4php4s5b457d/fyi.atstore.listing.detail/3mj667g65ct2x",
+    "aliases": [
+      "url:bsky.app"
+    ],
+    "title": "Bluesky",
+    "url": "https://bsky.app",
+    "description": "Social media as it should be. Find your community among millions of users, unleash your creativity, and have some fun again.",
+    "section": "apps/social",
+    "flags": [],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:dvy6bdnofdfc4php4s5b457d/fyi.atstore.listing.detail/3mj66b5zles2j",
+    "aliases": [
+      "url:fed.brid.gy"
+    ],
+    "title": "Fediverse vs Atproto Bridging",
+    "url": "https://fed.brid.gy",
+    "description": "Community forums discussing ActivityPub interoperability.",
+    "section": "community",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:dvy6bdnofdfc4php4s5b457d/fyi.atstore.listing.detail/3mj66chh2lt2x",
+    "aliases": [
+      "url:flushes.app"
+    ],
+    "title": "Flushes",
+    "url": "https://flushes.app",
+    "description": "The world's first decentralized social media app for sharing the most universal human experience.",
+    "section": "apps/social",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:dvy6bdnofdfc4php4s5b457d/fyi.atstore.listing.detail/3mj66f5wn6q2f",
+    "aliases": [
+      "url:pdsls.dev"
+    ],
+    "title": "PDSls",
+    "url": "https://pdsls.dev",
+    "description": "Browse the public data on atproto.",
+    "section": "apps/developer",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:dvy6bdnofdfc4php4s5b457d/fyi.atstore.listing.detail/3mj66f7fn3q2f",
+    "aliases": [
+      "atstore:at://did:plc:rnpkyqnmsw4ipey6eotbdnnf/fyi.atstore.listing.detail/3mrgertq7l26f",
+      "url:pdsmoover.com"
+    ],
+    "title": "PDS MOOver",
+    "url": "https://pdsmoover.com",
+    "description": "ATProto tools for PDS migrations and backups.",
+    "section": "apps/productivity",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:dvy6bdnofdfc4php4s5b457d/fyi.atstore.listing.detail/3mj66fpkcbn2h",
+    "aliases": [
+      "url:puzzmo.com"
+    ],
+    "title": "Puzzmo",
+    "url": "https://puzzmo.com",
+    "description": "The new place for thoughtful puzzles.",
+    "section": "apps/games",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:dvy6bdnofdfc4php4s5b457d/fyi.atstore.listing.detail/3mj66gukiq22l",
+    "aliases": [
+      "url:skyboard.dev"
+    ],
+    "title": "Skyboard",
+    "url": "https://skyboard.dev",
+    "description": "Collaborative project management built on the AT Protocol.",
+    "section": "apps/productivity",
+    "flags": [],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:dvy6bdnofdfc4php4s5b457d/fyi.atstore.listing.detail/3mj66gyiwin2e",
+    "aliases": [
+      "url:skyfeed.app"
+    ],
+    "title": "SkyFeed",
+    "url": "https://skyfeed.app",
+    "description": "A powerful UI for visually building your own custom feeds without coding.",
+    "section": "bots-feeds",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:dvy6bdnofdfc4php4s5b457d/fyi.atstore.listing.detail/3mj66idq2fp2t",
+    "aliases": [
+      "url:tangled.org"
+    ],
+    "title": "Tangled",
+    "url": "https://tangled.org",
+    "description": "A git collaboration platform, built on atproto.",
+    "section": "apps/developer",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:dvy6bdnofdfc4php4s5b457d/fyi.atstore.listing.detail/3mj66jiiivi2x",
+    "aliases": [
+      "url:youandme.at"
+    ],
+    "title": "You & Me",
+    "url": "https://youandme.at",
+    "description": "Connect with people around you on the AT Protocol.",
+    "section": "apps/social",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:dvy6bdnofdfc4php4s5b457d/fyi.atstore.listing.detail/3mj66wdkxbh27",
+    "aliases": [
+      "url:aetheros.computer"
+    ],
+    "title": "Aether OS",
+    "url": "https://aetheros.computer",
+    "description": "A desktop environment for the AT Protocol. 42+ apps running in your browser, your data stays on your PDS.",
+    "section": "apps/other",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:dvy6bdnofdfc4php4s5b457d/fyi.atstore.listing.detail/3mjfrdvgkp72e",
+    "aliases": [
+      "url:status.zzstoatzz.io"
+    ],
+    "title": "status",
+    "url": "https://status.zzstoatzz.io",
+    "description": "Share what you're up to.",
+    "section": "apps/social",
+    "flags": [],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:dvy6bdnofdfc4php4s5b457d/fyi.atstore.listing.detail/3mjfrxcfv4vby",
+    "aliases": [
+      "url:skyrdle.com"
+    ],
+    "title": "Skyrdle",
+    "url": "https://skyrdle.com",
+    "description": "Daily word puzzle on AT Protocol.",
+    "section": "apps/games",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:dvy6bdnofdfc4php4s5b457d/fyi.atstore.listing.detail/3mkjss6n7vuza",
+    "aliases": [
+      "url:atstore.fyi"
+    ],
+    "title": "ATStore",
+    "url": "https://atstore.fyi",
+    "description": "Find your next favorite app.",
+    "section": "apps/books-reviews",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:dy67wyyakm7u4v2lthy5zwbn/fyi.atstore.listing.detail/3mr7qdszrk2lp",
+    "aliases": [
+      "url:comail.at"
+    ],
+    "title": "comail",
+    "url": "https://comail.at",
+    "description": "Cooperative email for atproto.",
+    "section": "apps/developer",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:e5sycehmo2p3ze6qvrrsurcc/fyi.atstore.listing.detail/3mkh2yhlxzcsc",
+    "aliases": [
+      "url:onelink.to/boost-blue-atst"
+    ],
+    "title": "Boost Blue",
+    "url": "https://onelink.to/boost-blue-atst",
+    "description": "Boost your Bluesky experience.",
+    "section": "apps/other",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:e7rftrdyz5e2rw4y6ocszew2/fyi.atstore.listing.detail/3mkinhlyjfk55",
+    "aliases": [
+      "url:grain.social"
+    ],
+    "title": "Grain",
+    "url": "https://grain.social",
+    "description": "Photography focused photo sharing platform.",
+    "section": "apps/photo",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:enu2j5xjlqsjaylv3du4myh4/fyi.atstore.listing.detail/3mkigtshwosb3",
+    "aliases": [
+      "url:bookhive.buzz"
+    ],
+    "title": "BookHive",
+    "url": "https://bookhive.buzz",
+    "description": "The social platform for book lovers.",
+    "section": "apps/books-reviews",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:erq7dkfm5xaq4o66rmtaas53/fyi.atstore.listing.detail/3n466ut4gssdq",
+    "aliases": [
+      "url:tablecrew.app"
+    ],
+    "title": "TableCrew",
+    "url": "https://tablecrew.app",
+    "description": "Track your board games and plays with your friends.",
+    "section": "apps/games",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:eypg6v3q62jkpoxbgicirvjs/fyi.atstore.listing.detail/3mnhhgryggkoj",
+    "aliases": [
+      "url:cartes.app"
+    ],
+    "title": "Cartes.app",
+    "url": "https://cartes.app",
+    "description": "Open source map with AT place reviews.",
+    "section": "apps/books-reviews",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:f4os2wz5fjl56xpwcvtnqu7m/fyi.atstore.listing.detail/3mpjb3fty62nt",
+    "aliases": [
+      "url:standard-reader.app"
+    ],
+    "title": "Standard Reader",
+    "url": "https://standard-reader.app",
+    "description": "Fresh writing from the publications you follow, every day.",
+    "section": "apps/publishing",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:g7d3ia2ctyxputd3pjuccp2t/fyi.atstore.listing.detail/3mr74hk5epk66",
+    "aliases": [
+      "url:askeverything.app"
+    ],
+    "title": "Ask Everything",
+    "url": "https://askeverything.app",
+    "description": "Ask, answer, & explore questions about everything.",
+    "section": "apps/social",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:gktrthagvfvzkotyr3n2foox/fyi.atstore.listing.detail/3mtpahouumsbs",
+    "aliases": [
+      "url:kimbia.app"
+    ],
+    "title": "Kimbia",
+    "url": "https://kimbia.app",
+    "description": "Your training journal. Yours, forever.",
+    "section": "apps/other",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:hbatvb5gxvu5hgwn7manwvcu/fyi.atstore.listing.detail/3mzros54ankpw",
+    "aliases": [
+      "url:blampow.app"
+    ],
+    "title": "BlamPow",
+    "url": "https://blampow.app",
+    "description": "Make and read comics. Simple by design.",
+    "section": "apps/publishing",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:hcwfdlmprcc335oixyfsw7u3/fyi.atstore.listing.detail/3mkjzrq5ip2qe",
+    "aliases": [
+      "url:keytrace.dev"
+    ],
+    "title": "Keytrace",
+    "url": "https://keytrace.dev",
+    "description": "Link GitHub, domains, and other accounts to your internet handle.",
+    "section": "apps/personal-page",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:hwrvjq2sdnwezsciqr4vtngf/fyi.atstore.listing.detail/3mkeu2uevm2it",
+    "aliases": [
+      "url:squire.guide"
+    ],
+    "title": "Squire",
+    "url": "https://squire.guide",
+    "description": "The task-sorting assistant for the modern adventuring knight.",
+    "section": "apps/productivity",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:i6y3jdklpvkjvynvsrnqfdoq/fyi.atstore.listing.detail/3mjaqzmmlyk4p",
+    "aliases": [
+      "url:graze.social"
+    ],
+    "title": "Graze",
+    "url": "https://graze.social",
+    "description": "Build custom social feeds. Grow your audience. Keep the revenue. No code required.",
+    "section": "apps/other",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:izttpdp3l6vss5crelt5kcux/fyi.atstore.listing.detail/3mqmb7emiusy5",
+    "aliases": [
+      "url:mu.social"
+    ],
+    "title": "Mu",
+    "url": "https://mu.social",
+    "description": "Proper Cringe™.",
+    "section": "apps/news",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:j5ttxzdb5kwo4mcqkmzgvt33/fyi.atstore.listing.detail/3mm5o6k4e62bn",
+    "aliases": [
+      "url:beaconbits.app"
+    ],
+    "title": "Beacon Bits",
+    "url": "https://beaconbits.app",
+    "description": "Put your posts on the map.",
+    "section": "apps/other",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:jaur46k6ijyfvl4lojza7eic/fyi.atstore.listing.detail/3mkl2pbqle2p6",
+    "aliases": [
+      "url:currents.is/explore"
+    ],
+    "title": "Currents",
+    "url": "https://currents.is/explore",
+    "description": "Save inspiration and curate personalized visual feeds.",
+    "section": "apps/photo",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:k7wclckeajmuibxbamtbejjg/fyi.atstore.listing.detail/3mkiitkc44spk",
+    "aliases": [
+      "url:semble.so"
+    ],
+    "title": "Semble",
+    "url": "https://semble.so",
+    "description": "Social knowledge network for your research trails.",
+    "section": "apps/productivity",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:kg77b5troxbtudevqnfvqba7/fyi.atstore.listing.detail/3mkkkqtsvx2uc",
+    "aliases": [
+      "url:winesky.app"
+    ],
+    "title": "Winesky",
+    "url": "https://winesky.app",
+    "description": "Your personal AI sommelier and wine cellar manager.",
+    "section": "apps/books-reviews",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:kvky2g3jynpp7wvltxkz74h4/fyi.atstore.listing.detail/3mlaxtnralc64",
+    "aliases": [
+      "url:pronouns.blue"
+    ],
+    "title": "Pronouns",
+    "url": "https://pronouns.blue",
+    "description": "Share your names and pronouns on ATproto.",
+    "section": "apps/personal-page",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:kwgllf365cwmxbnxitx4pjdj/fyi.atstore.listing.detail/3mkivhwatns42",
+    "aliases": [
+      "url:rpg.actor"
+    ],
+    "title": "rpg.actor",
+    "url": "https://rpg.actor",
+    "description": "Build your character on rpg.actor and have fun playing in many worlds!",
+    "section": "apps/games",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:l37i5se642dgeb7kmrdwoqv4/fyi.atstore.listing.detail/3mktrjn5xgsfo",
+    "aliases": [
+      "url:atls.city"
+    ],
+    "title": "ATlas",
+    "url": "https://atls.city",
+    "description": "Bringing the ATmosphere together.",
+    "section": "apps/community",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:lcieujcfkv4jx7gehsvok3pr/fyi.atstore.listing.detail/3ml5mkflatsgz",
+    "aliases": [
+      "url:anisota.net"
+    ],
+    "title": "Anisota",
+    "url": "https://anisota.net",
+    "description": "A radical yet peaceful user interface for Bluesky, ATProto, and ATmosphere-based social media.",
+    "section": "apps/social",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:ma37sd3y64o4j7pl57mwn7lb/fyi.atstore.listing.detail/3mkxwbydlncdh",
+    "aliases": [
+      "url:openmkt.app"
+    ],
+    "title": "Open Market",
+    "url": "https://openmkt.app",
+    "description": "Browse local listings on Open Market. Find great deals on items for sale in your area without fees or middlemen.",
+    "section": "apps/other",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:mprdjqjluoswa7awzggaggj3/fyi.atstore.listing.detail/3mkiem5w5k2l6",
+    "aliases": [
+      "url:colibri.social"
+    ],
+    "title": "Colibri",
+    "url": "https://colibri.social",
+    "description": "Call, chat, and hang out on a platform built for you!",
+    "section": "apps/social",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:nckosudltxrtrjkt4zz4jy5y/fyi.atstore.listing.detail/3mlweswilzk3p",
+    "aliases": [
+      "url:marque.at"
+    ],
+    "title": "Marque",
+    "url": "https://marque.at",
+    "description": "Claim your name on the open web.",
+    "section": "apps/developer",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:nstiflhvn4dywu5xlwq5wp4v/fyi.atstore.listing.detail/3mugi5hkum2x6",
+    "aliases": [
+      "url:witchsky.app"
+    ],
+    "title": "Witchsky",
+    "url": "https://witchsky.app",
+    "description": "Bluesky app with some witchin' additions 💫.",
+    "section": "apps/social",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:o47m2tapdigvkrb6cc46awi6/fyi.atstore.listing.detail/3my7avpzpccgp",
+    "aliases": [
+      "url:bskycheck.com"
+    ],
+    "title": "bskycheck",
+    "url": "https://bskycheck.com",
+    "description": "Live Bluesky stats, trends and free account tools.",
+    "section": "apps/other",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:p73ep7av7xeaeou4awrmy45q/fyi.atstore.listing.detail/3mkiz7bmzkkxh",
+    "aliases": [
+      "url:atpr.to"
+    ],
+    "title": "atpr.to",
+    "url": "https://atpr.to",
+    "description": "AT Protocol URL shortener — links stored in your own PDS.",
+    "section": "apps/developer",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:pgjkomf37an4czloay5zeth6/fyi.atstore.listing.detail/3mkni5k5q5kxx",
+    "aliases": [
+      "url:offprint.app"
+    ],
+    "title": "Offprint",
+    "url": "https://offprint.app",
+    "description": "Publishing infrastructure for the open web.",
+    "section": "apps/publishing",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:pwpuqwge6g7xrjmfbw73uycw/fyi.atstore.listing.detail/3mkl32bgt3s5r",
+    "aliases": [
+      "url:zeens.app"
+    ],
+    "title": "Zeens",
+    "url": "https://zeens.app",
+    "description": "A photography community built on ATProtocol.",
+    "section": "apps/photo",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:q2fua5gykeuir2hs2gkssygo/games.atmosphere.define/skytamari",
+    "aliases": [
+      "url:skytamari.samantha.wiki"
+    ],
+    "title": "Skytamari",
+    "url": "https://skytamari.samantha.wiki",
+    "description": "Roll up your Bluesky follows into a growing ball.",
+    "section": "apps/games",
+    "flags": [],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:qic76y2rz6hog4ashqm5kvwp/fyi.atstore.listing.detail/3mr3ru3ga423q",
+    "aliases": [
+      "url:blueskytracker.app"
+    ],
+    "title": "Tracker - Manager for Bluesky",
+    "url": "https://blueskytracker.app",
+    "description": "Track & Manage in real time your network. The must have companion app for Bluesky.",
+    "section": "apps/other",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:qoti4acfmc5wg6zzmtix6hse/fyi.atstore.listing.detail/3mqpstfiimsuz",
+    "aliases": [
+      "url:gainforest.app"
+    ],
+    "title": "GainForest",
+    "url": "https://gainforest.app",
+    "description": "Protecting and restoring Earth's forests with transparent conservation data.",
+    "section": "apps/other",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:ra4jsemddo2ii4pn5jaf6x4v/fyi.atstore.listing.detail/3mkmvxopqgsia",
+    "aliases": [
+      "url:skyreader.app"
+    ],
+    "title": "Skyreader",
+    "url": "https://skyreader.app",
+    "description": "Read everything from everywhere. Make sense of it all.",
+    "section": "apps/news",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:rbvrr34edl5ddpuwcubjiost/fyi.atstore.listing.detail/3mkijapfmwcvs",
+    "aliases": [
+      "url:stream.place"
+    ],
+    "title": "Stream.place",
+    "url": "https://stream.place",
+    "description": "Open Source Livestreaming on the AT Protocol.",
+    "section": "apps/audio-video",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:revjuqmkvrw6fnkxppqtszpv/fyi.atstore.listing.detail/3mkkyjyup6kdv",
+    "aliases": [
+      "url:pckt.blog"
+    ],
+    "title": "pckt.blog",
+    "url": "https://pckt.blog",
+    "description": "A distraction-free space to write and share your story. Just you, and your words.",
+    "section": "apps/publishing",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:rjqn3agdb74cszhqcpii4sne/fyi.atstore.listing.detail/3mkid4nadskrz",
+    "aliases": [
+      "url:margin.at"
+    ],
+    "title": "Margin",
+    "url": "https://margin.at",
+    "description": "Write in the margins of the web. Annotate any URL with AT Protocol.",
+    "section": "apps/publishing",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:ryed5tnzwmpwbidrsuwrlwwb/fyi.atstore.listing.detail/3mkkdlphhxkgj",
+    "aliases": [
+      "url:sill.social"
+    ],
+    "title": "Sill",
+    "url": "https://sill.social",
+    "description": "Streamlines your Bluesky and Mastodon feeds to give you a clear picture of what's happening.",
+    "section": "apps/news",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:tgqpjtx2hoixdrlvbujlt2f7/fyi.atstore.listing.detail/3mkjtmc5zhk3s",
+    "aliases": [
+      "url:fluxapp.blue"
+    ],
+    "title": "Flux",
+    "url": "https://fluxapp.blue",
+    "description": "A calm, beautiful Bluesky client app for iOS.",
+    "section": "apps/other",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:thpg3rkgfslxsgeekhkxgdyu/fyi.atstore.listing.detail/3mnyzgecpj2md",
+    "aliases": [
+      "url:linkat.blue"
+    ],
+    "title": "Linkat",
+    "url": "https://linkat.blue",
+    "description": "ATProto service for creating a \"Link in Bio\" for Bluesky. Your links are saved in your PDS.",
+    "section": "apps/personal-page",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:uixgxpiqf4i63p6rgpu7ytmx/fyi.atstore.listing.detail/3n2ngoj2nxsd4",
+    "aliases": [
+      "url:nagi.suibari.com"
+    ],
+    "title": "Nagi",
+    "url": "https://nagi.suibari.com",
+    "description": "A social media platform where you can freely share your thoughts without worrying about like counts or follower numbers.",
+    "section": "apps/games",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:vs3hnzq2daqbszxlysywzy54/fyi.atstore.listing.detail/3mkicpejsdsfd",
+    "aliases": [
+      "url:plyr.fm"
+    ],
+    "title": "plyr.fm",
+    "url": "https://plyr.fm",
+    "description": "Audio streaming app.",
+    "section": "apps/audio-video",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:vwgznil6uxxfo2gnxawkj745/fyi.atstore.listing.detail/3mslu4o73uki4",
+    "aliases": [
+      "url:writizzy.com"
+    ],
+    "title": "writizzy",
+    "url": "https://writizzy.com",
+    "description": "The web deserves more independent publishing.",
+    "section": "apps/publishing",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:wfj5kyialpmcv2fzk6uqwsln/fyi.atstore.listing.detail/3mkisrucfr2uc",
+    "aliases": [
+      "url:atcr.io"
+    ],
+    "title": "ATCR",
+    "url": "https://atcr.io",
+    "description": "Push and pull Docker images on the AT Protocol.",
+    "section": "apps/developer",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:xfs42pjf3n7imvgrdrp7xvez/fyi.atstore.listing.detail/3mkihgsgwb27y",
+    "aliases": [
+      "url:lichen.wiki"
+    ],
+    "title": "lichen.wiki",
+    "url": "https://lichen.wiki",
+    "description": "Collaborative knowledge platform on AT Proto.",
+    "section": "apps/publishing",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:xmzo2kzjelr3vdx66y6khumm/games.atmosphere.define/atmochi",
+    "aliases": [
+      "url:atmochi.pet"
+    ],
+    "title": "Atmochi",
+    "url": "https://atmochi.pet",
+    "description": "Post, play, code, write: your pet eats it all.",
+    "section": "apps/games",
+    "flags": [],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:z6a2tfjek74wmqinw5vjzbed/fyi.atstore.listing.detail/3mtccz6kwtcd6",
+    "aliases": [
+      "url:userstyles.club"
+    ],
+    "title": "userstyles.club",
+    "url": "https://userstyles.club",
+    "description": "The club for sharing, discovering, and installing userstyles.",
+    "section": "apps/publishing",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:zezz2wl7z2q6rvm4qtcp7aig/fyi.atstore.listing.detail/3mksdp73bukpu",
+    "aliases": [
+      "url:favs.blue"
+    ],
+    "title": "favs.blue",
+    "url": "https://favs.blue",
+    "description": "See any Bluesky account's most popular posts.",
+    "section": "apps/other",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:zzmeflm2wzrrgcaam6bw3kaf/fyi.atstore.listing.detail/3mkpls2aa62c3",
+    "aliases": [
+      "url:play.google.com/store/apps/details?id=com.gmail.mfnboer.skywalker"
+    ],
+    "title": "Skywalker",
+    "url": "https://play.google.com/store/apps/details?id=com.gmail.mfnboer.skywalker",
+    "description": "3rd party Android client for Bluesky.",
+    "section": "apps/other",
+    "flags": [],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:web:lexidraw.app/fyi.atstore.listing.detail/3mro2fgobzckk",
+    "aliases": [
+      "url:lexidraw.app"
+    ],
+    "title": "Lexidraw",
+    "url": "https://lexidraw.app",
+    "description": "An Excalidraw fork where your drawings follow you.",
+    "section": "apps/creative",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:web:vessel.darkworld.download/fyi.atstore.listing.detail/3n3jvlaq6bcbp",
+    "aliases": [
+      "url:tenna.party"
+    ],
+    "title": "tenna.party",
+    "url": "https://tenna.party",
+    "description": "A fork of Witchsky with the good stuff.",
+    "section": "apps/other",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "crates:atproto-client",
+    "aliases": [],
+    "title": "atproto-client",
+    "url": "https://crates.io/crates/atproto-client",
+    "description": "HTTP client for AT Protocol services with OAuth and identity integration.",
+    "section": "sdks/rust",
+    "flags": [
+      "crate"
+    ],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-22"
+    }
+  },
+  {
+    "id": "crates:atproto-dasl",
+    "aliases": [],
+    "title": "atproto-dasl",
+    "url": "https://crates.io/crates/atproto-dasl",
+    "description": "DASL (Data-Addressed Structures & Links) implementation for AT Protocol.",
+    "section": "sdks/rust",
+    "flags": [
+      "crate"
+    ],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-22"
+    }
+  },
+  {
+    "id": "crates:atproto-identity",
+    "aliases": [],
+    "title": "atproto-identity",
+    "url": "https://crates.io/crates/atproto-identity",
+    "description": "AT Protocol identity management - DID resolution, handle resolution, and cryptographic operations.",
+    "section": "sdks/rust",
+    "flags": [
+      "crate"
+    ],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-22"
+    }
+  },
+  {
+    "id": "crates:atproto-oauth",
+    "aliases": [],
+    "title": "atproto-oauth",
+    "url": "https://crates.io/crates/atproto-oauth",
+    "description": "OAuth workflow implementation for AT Protocol - PKCE, DPoP, and secure authentication flows.",
+    "section": "sdks/rust",
+    "flags": [
+      "crate"
+    ],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-22"
+    }
+  },
+  {
+    "id": "crates:atproto-record",
+    "aliases": [],
+    "title": "atproto-record",
+    "url": "https://crates.io/crates/atproto-record",
+    "description": "AT Protocol record types and the encodings records are built from - AT-URIs, TIDs, datetimes, bytes, and the community lexicon types.",
+    "section": "sdks/rust",
+    "flags": [
+      "crate"
+    ],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-22"
+    }
+  },
+  {
+    "id": "crates:atproto-repo",
+    "aliases": [],
+    "title": "atproto-repo",
+    "url": "https://crates.io/crates/atproto-repo",
+    "description": "AT Protocol repository handling - Merkle Search Tree, signed commits and record access; CAR and block storage re-exported from atproto-dasl.",
+    "section": "sdks/rust",
+    "flags": [
+      "crate"
+    ],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-22"
+    }
+  },
+  {
+    "id": "crates:atproto-space",
+    "aliases": [],
+    "title": "atproto-space",
+    "url": "https://crates.io/crates/atproto-space",
+    "description": "AT Protocol permissioned-data spaces — primitives for the 0016 Atproto Spaces draft (LtHash, commits and their MACs, delegation-token/space-credential JWTs…",
+    "section": "sdks/rust",
+    "flags": [
+      "crate"
+    ],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-22"
+    }
+  },
+  {
+    "id": "crates:atproto-space-client",
+    "aliases": [],
+    "title": "atproto-space-client",
+    "url": "https://crates.io/crates/atproto-space-client",
+    "description": "XRPC client for AT Protocol permissioned-data spaces - the 0016 credential exchange, records, sync, notify registration, and space management.",
+    "section": "sdks/rust",
+    "flags": [
+      "crate"
+    ],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-22"
+    }
+  },
+  {
+    "id": "crates:jacquard",
+    "aliases": [],
+    "title": "jacquard",
+    "url": "https://crates.io/crates/jacquard",
+    "description": "Simple and powerful AT Protocol client library for Rust.",
+    "section": "sdks/rust",
+    "flags": [
+      "crate"
+    ],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-22"
+    }
+  },
+  {
+    "id": "crates:jacquard-api",
+    "aliases": [],
+    "title": "jacquard-api",
+    "url": "https://crates.io/crates/jacquard-api",
+    "description": "Generated AT Protocol API bindings for Jacquard.",
+    "section": "sdks/rust",
+    "flags": [
+      "crate"
+    ],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-22"
+    }
+  },
+  {
+    "id": "crates:jacquard-common",
+    "aliases": [],
+    "title": "jacquard-common",
+    "url": "https://crates.io/crates/jacquard-common",
+    "description": "Core AT Protocol types and utilities for Jacquard.",
+    "section": "sdks/rust",
+    "flags": [
+      "crate"
+    ],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-22"
+    }
+  },
+  {
+    "id": "crates:jacquard-derive",
+    "aliases": [],
+    "title": "jacquard-derive",
+    "url": "https://crates.io/crates/jacquard-derive",
+    "description": "Procedural macros for Jacquard lexicon types.",
+    "section": "sdks/rust",
+    "flags": [
+      "crate"
+    ],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-22"
+    }
+  },
+  {
+    "id": "crates:jacquard-identity",
+    "aliases": [],
+    "title": "jacquard-identity",
+    "url": "https://crates.io/crates/jacquard-identity",
+    "description": "ATProto identity resolution utilities for Jacquard.",
+    "section": "sdks/rust",
+    "flags": [
+      "crate"
+    ],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-22"
+    }
+  },
+  {
+    "id": "crates:jacquard-lexgen",
+    "aliases": [],
+    "title": "jacquard-lexgen",
+    "url": "https://crates.io/crates/jacquard-lexgen",
+    "description": "Lexicon fetching and code generation binaries for Jacquard.",
+    "section": "sdks/rust",
+    "flags": [
+      "crate"
+    ],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-22"
+    }
+  },
+  {
+    "id": "crates:jacquard-lexicon",
+    "aliases": [],
+    "title": "jacquard-lexicon",
+    "url": "https://crates.io/crates/jacquard-lexicon",
+    "description": "Lexicon schema parsing and code generation for Jacquard.",
+    "section": "sdks/rust",
+    "flags": [
+      "crate"
+    ],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-22"
+    }
+  },
+  {
+    "id": "crates:jacquard-oauth",
+    "aliases": [],
+    "title": "jacquard-oauth",
+    "url": "https://crates.io/crates/jacquard-oauth",
+    "description": "AT Protocol OAuth 2.1 core types and helpers for Jacquard.",
+    "section": "sdks/rust",
+    "flags": [
+      "crate"
+    ],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-22"
+    }
+  },
+  {
+    "id": "crates:jacquard-repo",
+    "aliases": [],
+    "title": "jacquard-repo",
+    "url": "https://crates.io/crates/jacquard-repo",
+    "description": "AT Protocol repository primitives: MST, commits, CAR I/O.",
+    "section": "sdks/rust",
+    "flags": [
+      "crate"
+    ],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-22"
+    }
+  },
+  {
+    "id": "crates:tapped",
+    "aliases": [],
+    "title": "tapped",
+    "url": "https://crates.io/crates/tapped",
+    "description": "Rust wrapper for the tap ATProto utility.",
+    "section": "sdks/rust",
+    "flags": [
+      "crate"
+    ],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-22"
+    }
+  },
+  {
+    "id": "npm:@alfe.ai/social-mcp",
+    "aliases": [],
+    "title": "@alfe.ai/social-mcp",
+    "url": "https://npmx.dev/package/@alfe.ai/social-mcp",
+    "description": "Server — post, engage, and read on connected social accounts (Bluesky today; X / Meta / Threads / LinkedIn / Pinterest / TikTok / Reddit / YouTube on the…",
+    "section": "tools",
+    "flags": [
+      "cli",
+      "npm"
+    ],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-22"
+    }
+  },
+  {
+    "id": "npm:@atcute/space",
+    "aliases": [],
+    "title": "@atcute/space",
+    "url": "https://npmx.dev/package/@atcute/space",
+    "description": "Lightweight AT Protocol spaces primitives.",
+    "section": "sdks/typescript",
+    "flags": [
+      "npm"
+    ],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-22"
+    }
+  },
+  {
+    "id": "npm:@atcute/star",
+    "aliases": [],
+    "title": "@atcute/star",
+    "url": "https://npmx.dev/package/@atcute/star",
+    "description": "Lightweight STAR (streaming archives) codec for AT Protocol.",
+    "section": "sdks/typescript",
+    "flags": [
+      "npm"
+    ],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-22"
+    }
+  },
+  {
+    "id": "npm:@bluelines-stream/sdk",
+    "aliases": [],
+    "title": "@bluelines-stream/sdk",
+    "url": "https://npmx.dev/package/@bluelines-stream/sdk",
+    "description": "For bluelines.stream: presence and voice calls for atproto apps, in browsers and React Native.",
+    "section": "sdks/typescript",
+    "flags": [
+      "npm"
+    ],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-22"
+    }
+  },
+  {
+    "id": "npm:@bluelines-stream/sdk-locales",
+    "aliases": [],
+    "title": "@bluelines-stream/sdk-locales",
+    "url": "https://npmx.dev/package/@bluelines-stream/sdk-locales",
+    "description": "Default labels in 16 languages for the codes returned by @bluelines-stream/sdk.",
+    "section": "sdks/typescript",
+    "flags": [
+      "npm"
+    ],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-22"
+    }
+  },
+  {
+    "id": "npm:@dineway-ai/plugin-atproto",
+    "aliases": [],
+    "title": "@dineway-ai/plugin-atproto",
+    "url": "https://npmx.dev/package/@dineway-ai/plugin-atproto",
+    "description": "AT Protocol / standard.site syndication plugin for Dineway Agentic Web builder.",
+    "section": "sdks/typescript",
+    "flags": [
+      "npm"
+    ],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-22"
+    }
+  },
+  {
+    "id": "npm:@dineway-ai/plugin-embeds",
+    "aliases": [],
+    "title": "@dineway-ai/plugin-embeds",
+    "url": "https://npmx.dev/package/@dineway-ai/plugin-embeds",
+    "description": "Embed blocks for Dineway Agentic Web builder - YouTube, Vimeo, Twitter, Bluesky, Mastodon, and more.",
+    "section": "sdks/typescript",
+    "flags": [
+      "npm"
+    ],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-22"
+    }
+  },
+  {
+    "id": "npm:@loom-sdk/app",
+    "aliases": [],
+    "title": "@loom-sdk/app",
+    "url": "https://npmx.dev/package/@loom-sdk/app",
+    "description": "Umbrella package that re-exports the Loom backend, adapters, and runtime helpers.",
+    "section": "sdks/typescript",
+    "flags": [
+      "npm"
+    ],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-22"
+    }
+  },
+  {
+    "id": "npm:@loom-sdk/atproto",
+    "aliases": [],
+    "title": "@loom-sdk/atproto",
+    "url": "https://npmx.dev/package/@loom-sdk/atproto",
+    "description": "And Atmosphere adapters for Loom: OAuth, PDS repos, groups, and Spaces.",
+    "section": "infrastructure",
+    "flags": [
+      "npm"
+    ],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-22"
+    }
+  },
+  {
+    "id": "npm:@loom-sdk/happyview",
+    "aliases": [],
+    "title": "@loom-sdk/happyview",
+    "url": "https://npmx.dev/package/@loom-sdk/happyview",
+    "description": "XRPC read-model and backfill client for Loom.",
+    "section": "infrastructure",
+    "flags": [
+      "npm"
+    ],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-22"
+    }
+  },
+  {
+    "id": "npm:@loom-sdk/indexer",
+    "aliases": [],
+    "title": "@loom-sdk/indexer",
+    "url": "https://npmx.dev/package/@loom-sdk/indexer",
+    "description": "Jetstream and Atmosphere Space indexing for Loom.",
+    "section": "firehose",
+    "flags": [
+      "npm"
+    ],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-22"
+    }
+  },
+  {
+    "id": "npm:@omnisocials/sdk",
+    "aliases": [],
+    "title": "@omnisocials/sdk",
+    "url": "https://npmx.dev/package/@omnisocials/sdk",
+    "description": "Official Node.js / TypeScript SDK for the OmniSocials API. Schedule and publish social media posts across 12 platforms.",
+    "section": "sdks/typescript",
+    "flags": [
+      "npm"
+    ],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-22"
+    }
+  },
+  {
+    "id": "npm:@publicdomainrelay/atlibs",
+    "aliases": [],
+    "title": "@publicdomainrelay/atlibs",
+    "url": "https://npmx.dev/package/@publicdomainrelay/atlibs",
+    "description": "Run WebAssembly modules published as atproto records, in a browser page or a Node server: the host makes the XRPC calls a module plans, with the user's session.",
+    "section": "identity",
+    "flags": [
+      "npm"
+    ],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-22"
+    }
+  },
+  {
+    "id": "npm:@rocksky/cli",
+    "aliases": [],
+    "title": "@rocksky/cli",
+    "url": "https://npmx.dev/package/@rocksky/cli",
+    "description": "Command-line interface for Rocksky – scrobble tracks, view stats, and manage your listening history.",
+    "section": "tools",
+    "flags": [
+      "cli",
+      "npm"
+    ],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-22"
+    }
+  },
+  {
+    "id": "npm:@standard-reader/renderer-core",
+    "aliases": [],
+    "title": "@standard-reader/renderer-core",
+    "url": "https://npmx.dev/package/@standard-reader/renderer-core",
+    "description": "Framework-agnostic core for rendering Standard Site documents: parsing + a normalized render tree.",
+    "section": "sdks/typescript",
+    "flags": [
+      "npm"
+    ],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-22"
+    }
+  },
+  {
+    "id": "npm:@standard-reader/renderer-svelte",
+    "aliases": [],
+    "title": "@standard-reader/renderer-svelte",
+    "url": "https://npmx.dev/package/@standard-reader/renderer-svelte",
+    "description": "Headless, unstyled Svelte 5 renderer for Standard Site documents.",
+    "section": "sdks/typescript",
+    "flags": [
+      "npm"
+    ],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-22"
+    }
+  },
+  {
+    "id": "npm:coldsky",
+    "aliases": [],
+    "title": "coldsky",
+    "url": "https://npmx.dev/package/coldsky",
+    "description": "Library and the app for BlueSky.",
+    "section": "sdks/typescript",
+    "flags": [
+      "npm"
+    ],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-22"
+    }
+  },
+  {
+    "id": "npm:ihateposting-mcp",
+    "aliases": [],
+    "title": "ihateposting-mcp",
+    "url": "https://npmx.dev/package/ihateposting-mcp",
+    "description": "MCP server for iHatePosting — draft, schedule, and inspect social posts from Claude, Cursor, or any MCP client.",
+    "section": "tools",
+    "flags": [
+      "cli",
+      "npm"
+    ],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-22"
+    }
+  },
+  {
+    "id": "npm:postwharf",
+    "aliases": [],
+    "title": "postwharf",
+    "url": "https://npmx.dev/package/postwharf",
+    "description": "Post to every account you run, from your terminal or your agent.",
+    "section": "tools",
+    "flags": [
+      "cli",
+      "npm"
+    ],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-22"
+    }
+  },
+  {
+    "id": "npm:social-media-poster",
+    "aliases": [],
+    "title": "social-media-poster",
+    "url": "https://npmx.dev/package/social-media-poster",
+    "description": "Post to Facebook, Instagram, Threads, X, TikTok, Bluesky, and YouTube from one API, with consistent responses, token management, and cross-posting.",
+    "section": "sdks/typescript",
+    "flags": [
+      "npm"
+    ],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-22"
+    }
+  },
+  {
+    "id": "npm:streamplace",
+    "aliases": [],
+    "title": "streamplace",
+    "url": "https://npmx.dev/package/streamplace",
+    "description": "Live video on the AT Protocol.",
+    "section": "sdks/typescript",
+    "flags": [
+      "npm"
+    ],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-22"
+    }
+  },
+  {
+    "id": "npm:vibepost",
+    "aliases": [],
+    "title": "vibepost",
+    "url": "https://npmx.dev/package/vibepost",
+    "description": "Official CLI for VIBEPOST (vibepost.cc): write, schedule and publish social posts to X, LinkedIn, Threads, TikTok, Instagram and more from your terminal or CI…",
+    "section": "tools",
+    "flags": [
+      "cli",
+      "npm"
+    ],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:atproto.com/articles/atproto-for-distsys-engineers",
+    "aliases": [],
+    "title": "Atproto for distributed systems engineers",
+    "url": "https://atproto.com/articles/atproto-for-distsys-engineers",
+    "description": "A visual breakdown of how servers talk to each other without losing state.",
+    "section": "learn",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:atproto.com/blog",
+    "aliases": [],
+    "title": "ATproto Blog",
+    "url": "https://atproto.com/blog",
+    "description": "News, updates, and insights from the AT Protocol team.",
+    "section": "articles",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:atproto.com/docs",
+    "aliases": [],
+    "title": "The AT Protocol Official Docs",
+    "url": "https://atproto.com/docs",
+    "description": "The single source of truth for the protocol architecture.",
+    "section": "learn",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:atproto.com/guides/identity",
+    "aliases": [],
+    "title": "did:web Setup Guide",
+    "url": "https://atproto.com/guides/identity",
+    "description": "How to use your own domain directly as your network identity.",
+    "section": "identity",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:atproto.com/guides/the-at-stack",
+    "aliases": [],
+    "title": "The AT Stack",
+    "url": "https://atproto.com/guides/the-at-stack",
+    "description": "Components of the AT Protocol Stack.",
+    "section": "learn",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:atproto.com/specs/did",
+    "aliases": [],
+    "title": "atproto/identity",
+    "url": "https://atproto.com/specs/did",
+    "description": "DID (Decentralized Identifier) implementation details (did:plc and did:web).",
+    "section": "learn",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:atproto.com/specs/lexicon",
+    "aliases": [],
+    "title": "Lexicon Specification",
+    "url": "https://atproto.com/specs/lexicon",
+    "description": "The official documentation for the Lexicon schema language.",
+    "section": "learn",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:atproto.com/specs/oauth",
+    "aliases": [],
+    "title": "atproto OAuth Spec",
+    "url": "https://atproto.com/specs/oauth",
+    "description": "How to implement 3rd-party logins without handling user passwords.",
+    "section": "identity",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:atproto.com/specs/repository",
+    "aliases": [],
+    "title": "Data Repositories & MSTs",
+    "url": "https://atproto.com/specs/repository",
+    "description": "Readable specification of repositories and the Merkle Search Trees that make account portability possible.",
+    "section": "learn",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:atproto.com/specs/sync",
+    "aliases": [],
+    "title": "atproto/sync",
+    "url": "https://atproto.com/specs/sync",
+    "description": "How to synchronize data between a PDS and a Relay.",
+    "section": "learn",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:aturi.to",
+    "aliases": [],
+    "title": "Aturi",
+    "url": "https://aturi.to",
+    "description": "Switch clients, share universal links, browse any PDS.",
+    "section": "apps/productivity",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:bsky.app/profile/atproto.com",
+    "aliases": [],
+    "title": "@atproto.com (Bluesky)",
+    "url": "https://bsky.app/profile/atproto.com",
+    "description": "The official protocol account for announcements.",
+    "section": "community",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:bsky.social/about/blog",
+    "aliases": [],
+    "title": "Bluesky Blog",
+    "url": "https://bsky.social/about/blog",
+    "description": "The latest from Bluesky.",
+    "section": "articles",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:dholms.leaflet.pub",
+    "aliases": [],
+    "title": "Daniel's Leaflets",
+    "url": "https://dholms.leaflet.pub",
+    "description": "Blog posts by the head of protocol @ bsky.",
+    "section": "articles",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/alnkesq/appviewlite",
+    "aliases": [],
+    "title": "alnkesq/AppViewLite",
+    "url": "https://github.com/alnkesq/AppViewLite",
+    "description": "A Bluesky appview focused on low resource consumption.",
+    "section": "infrastructure",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/alyraffauf/tg",
+    "aliases": [],
+    "title": "alyraffauf/tg",
+    "url": "https://github.com/alyraffauf/tg",
+    "description": "A CLI client for Tangled, the AT Protocol git forge. Mirror.",
+    "section": "sdks/go",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/anhgelus/goat-site",
+    "aliases": [],
+    "title": "anhgelus/goat-site",
+    "url": "https://github.com/anhgelus/goat-site",
+    "description": "GoAT Site is a library that implements Standard.site in Go. (Mirror).",
+    "section": "sdks/go",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/anhgelus/xrpc",
+    "aliases": [],
+    "title": "anhgelus/xrpc",
+    "url": "https://github.com/anhgelus/xrpc",
+    "description": "Go library implementing a lightweight XRPC client for the AT Protocol. (Mirror).",
+    "section": "sdks/go",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/ascorbic/cirrus",
+    "aliases": [],
+    "title": "ascorbic/cirrus",
+    "url": "https://github.com/ascorbic/cirrus",
+    "description": "A single-user ATProto PDS that runs on a Cloudflare Worker.",
+    "section": "infrastructure",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/at-microcosm/microcosm-rs",
+    "aliases": [],
+    "title": "at-microcosm/microcosm-rs",
+    "url": "https://github.com/at-microcosm/microcosm-rs",
+    "description": "Rust atproto crates and services for microcosm.",
+    "section": "sdks/rust",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/atpota-to/aturi",
+    "aliases": [],
+    "title": "atpota-to/aturi",
+    "url": "https://github.com/atpota-to/aturi",
+    "description": "A free, open-source toolkit for navigating the Atmosphere. Switch clients, share universal links, discover lexicons, detect URIs, browse any PDS.",
+    "section": "sdks/typescript",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/atrium-rs/atrium",
+    "aliases": [],
+    "title": "atrium-rs/atrium",
+    "url": "https://github.com/atrium-rs/atrium",
+    "description": "Rust libraries for Bluesky's AT Protocol services.",
+    "section": "sdks/rust",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/aykhans/bsky-feedgen",
+    "aliases": [],
+    "title": "aykhans/bsky-feedgen",
+    "url": "https://github.com/aykhans/bsky-feedgen",
+    "description": "A Go-based feed generator for Bluesky, processing posts, generating a custom feed, and serving it via API.",
+    "section": "sdks/go",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/bigmoves/quickslice",
+    "aliases": [],
+    "title": "bigmoves/quickslice",
+    "url": "https://github.com/bigmoves/quickslice",
+    "description": "Auto-indexing service and GraphQL API for AT Protocol Records.",
+    "section": "firehose",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/blacksky-algorithms/rsky",
+    "aliases": [],
+    "title": "blacksky-algorithms/rsky",
+    "url": "https://github.com/blacksky-algorithms/rsky",
+    "description": "An AT Protocol implementation prioritizing community safety and self-governance, written in Rust.",
+    "section": "trust-safety",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/bluesky-social/atproto/discussions",
+    "aliases": [],
+    "title": "Bluesky Developer GitHub Discussions",
+    "url": "https://github.com/bluesky-social/atproto/discussions",
+    "description": "Core protocol decisions and Q&A.",
+    "section": "community",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/bluesky-social/atproto/tree/HEAD/packages/api",
+    "aliases": [],
+    "title": "@atproto/api",
+    "url": "https://github.com/bluesky-social/atproto/tree/main/packages/api",
+    "description": "Official TypeScript client for interacting with PDS and AppView instances.",
+    "section": "sdks/typescript",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/bluesky-social/atproto/tree/HEAD/packages/oauth/oauth-client-browser",
+    "aliases": [],
+    "title": "@atproto/oauth-client-browser",
+    "url": "https://github.com/bluesky-social/atproto/tree/main/packages/oauth/oauth-client-browser",
+    "description": "Official library for implementing AT Protocol OAuth in the browser.",
+    "section": "sdks/typescript",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/bluesky-social/feed-generator",
+    "aliases": [],
+    "title": "bluesky-social/feed-generator",
+    "url": "https://github.com/bluesky-social/feed-generator",
+    "description": "Official TS starter for building custom algorithmic feeds.",
+    "section": "starters",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/bluesky-social/indigo",
+    "aliases": [],
+    "title": "bluesky-social/indigo",
+    "url": "https://github.com/bluesky-social/indigo",
+    "description": "Official Go implementation of atproto (used for the core Relay/PDS).",
+    "section": "sdks/go",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/bluesky-social/jetstream",
+    "aliases": [],
+    "title": "bluesky-social/jetstream",
+    "url": "https://github.com/bluesky-social/jetstream",
+    "description": "The official, lightweight JSON firehose proxy. Essential for most app developers.",
+    "section": "firehose",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/bluesky-social/ozone",
+    "aliases": [],
+    "title": "bluesky-social/ozone",
+    "url": "https://github.com/bluesky-social/ozone",
+    "description": "Official collaborative moderation tool and labeling service for the AT Protocol.",
+    "section": "trust-safety",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/bluesky-social/pds",
+    "aliases": [],
+    "title": "bluesky-social/pds",
+    "url": "https://github.com/bluesky-social/pds",
+    "description": "Official PDS (Personal Data Server) container image, compose file, and documentation.",
+    "section": "infrastructure",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/blueskydotbot/bot-template-python",
+    "aliases": [],
+    "title": "blueskydotbot/bot-template-python",
+    "url": "https://github.com/blueskydotbot/bot-template-python",
+    "description": "Start a Bluesky bot in Python with an offline preview, app-password sign-in, and a reusable posting workflow.",
+    "section": "starters",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/blueskydotbot/bot-template-typescript",
+    "aliases": [],
+    "title": "blueskydotbot/bot-template-typescript",
+    "url": "https://github.com/blueskydotbot/bot-template-typescript",
+    "description": "A TypeScript starter for building a Bluesky bot, with an offline preview and a sample posting workflow.",
+    "section": "starters",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/breakzplatform/orkut",
+    "aliases": [],
+    "title": "breakzplatform/orkut",
+    "url": "https://github.com/breakzplatform/orkut",
+    "description": "Bluesky labeler that hands out Orkut-style profile badges (trustworthy, cool, sexy) to whoever likes its post.",
+    "section": "trust-safety",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/bsky-watch/labeler",
+    "aliases": [],
+    "title": "bsky-watch/labeler",
+    "url": "https://github.com/bsky-watch/labeler",
+    "description": "Basic ATproto labeler and a toolkit to make your own.",
+    "section": "trust-safety",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/callmearta/kite",
+    "aliases": [],
+    "title": "callmearta/kite",
+    "url": "https://github.com/callmearta/kite",
+    "description": "A BlueSky web client.",
+    "section": "sdks/typescript",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/cameronrye/atproto-mcp",
+    "aliases": [],
+    "title": "cameronrye/atproto-mcp",
+    "url": "https://github.com/cameronrye/atproto-mcp",
+    "description": "A MCP server that gives LLMs direct access to the AT Protocol ecosystem, enabling seamless interaction with Bluesky and other AT Protocol-based social networks.",
+    "section": "sdks/typescript",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/charliewilco/lexicodegen",
+    "aliases": [],
+    "title": "charliewilco/Lexicodegen",
+    "url": "https://github.com/charliewilco/Lexicodegen",
+    "description": "Generate Swift Codable models and XRPC client code from AT Protocol lexicons. 🦋.",
+    "section": "sdks/go",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/cometsh/comet",
+    "aliases": [],
+    "title": "cometsh/comet",
+    "url": "https://github.com/cometsh/comet",
+    "description": "Music streaming on ATProto!",
+    "section": "firehose",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/cometsh/drinkup",
+    "aliases": [],
+    "title": "cometsh/drinkup",
+    "url": "https://github.com/cometsh/drinkup",
+    "description": "Elixir ATProtocol firehose & subscription listener.",
+    "section": "firehose",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/cosmik-network/semble",
+    "aliases": [],
+    "title": "cosmik-network/semble",
+    "url": "https://github.com/cosmik-network/semble",
+    "description": "A social knowledge tool for research trails, built on ATProto.",
+    "section": "tools",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/danielroe/airspace",
+    "aliases": [],
+    "title": "danielroe/airspace",
+    "url": "https://github.com/danielroe/airspace",
+    "description": "The database you already have.",
+    "section": "lexicons",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/davhofer/botsky",
+    "aliases": [],
+    "title": "davhofer/botsky",
+    "url": "https://github.com/davhofer/botsky",
+    "description": "A Bluesky API client in Go with useful features for writing automated bots.",
+    "section": "sdks/go",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/david-engelmann/atproto",
+    "aliases": [],
+    "title": "david-engelmann/atproto",
+    "url": "https://github.com/david-engelmann/atproto",
+    "description": "Typed OCaml client for the AT Protocol, the open protocol behind Bluesky. opam install atproto.",
+    "section": "lexicons",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/davidbuchanan314/atmst",
+    "aliases": [],
+    "title": "DavidBuchanan314/atmst",
+    "url": "https://github.com/DavidBuchanan314/atmst",
+    "description": "A Python library for wrangling atproto-flavoured Merkle Search Trees.",
+    "section": "sdks/python",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/davidbuchanan314/millipds",
+    "aliases": [],
+    "title": "DavidBuchanan314/millipds",
+    "url": "https://github.com/DavidBuchanan314/millipds",
+    "description": "A from-scratch atproto PDS implementation in Python.",
+    "section": "infrastructure",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/davidbuchanan314/picopds",
+    "aliases": [],
+    "title": "DavidBuchanan314/picopds",
+    "url": "https://github.com/DavidBuchanan314/picopds",
+    "description": "A minimum viable atproto PDS for protocol experimentation purposes.",
+    "section": "infrastructure",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/developerdavi/screenshot-this-bsky",
+    "aliases": [],
+    "title": "developerdavi/screenshot-this-bsky",
+    "url": "https://github.com/developerdavi/screenshot-this-bsky",
+    "description": "A simple bot that generates a cool screenshot image for posts on Bluesky.",
+    "section": "bots-feeds",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/did-method-plc/did-method-plc",
+    "aliases": [],
+    "title": "Plc-Operations-Builder",
+    "url": "https://github.com/did-method-plc/did-method-plc",
+    "description": "Cryptographic tooling for rotating PDS hosting keys in your PLC document.",
+    "section": "identity",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/dollspace-gay/aurora-prism",
+    "aliases": [],
+    "title": "dollspace-gay/Aurora-Prism",
+    "url": "https://github.com/dollspace-gay/Aurora-Prism",
+    "description": "A third party Appview for ATproto.",
+    "section": "infrastructure",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/eddieoz/atproto-scam-detector",
+    "aliases": [],
+    "title": "eddieoz/atproto-scam-detector",
+    "url": "https://github.com/eddieoz/atproto-scam-detector",
+    "description": "Crypto-Labeler is an advanced, AI-powered labeling and moderation tool dedicated to protecting the BlueSky community. By identifying and addressing crypto…",
+    "section": "trust-safety",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/ewanc26/malachite",
+    "aliases": [],
+    "title": "ewanc26/malachite",
+    "url": "https://github.com/ewanc26/malachite",
+    "description": "Malachite is a tool to import your Last.fm and Spotify listening history to the AT Protocol network using the fm.teal.alpha.feed.play lexicon.",
+    "section": "tools",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/filosottile/bsky-backup-template",
+    "aliases": [],
+    "title": "FiloSottile/bsky-backup-template",
+    "url": "https://github.com/FiloSottile/bsky-backup-template",
+    "description": "Template repository for setting up a new ATProto repository backup using GitHub Actions.",
+    "section": "starters",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/flo-bit/blento",
+    "aliases": [],
+    "title": "flo-bit/blento",
+    "url": "https://github.com/flo-bit/blento",
+    "description": "Your bento style website with data hosted on your bluesky PDS, svelte/tailwind.",
+    "section": "infrastructure",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/formerlab/pgsky",
+    "aliases": [],
+    "title": "FormerLab/pgsky",
+    "url": "https://github.com/FormerLab/pgsky",
+    "description": "An AT Protocol / Bluesky client implemented as a PostgreSQL extension. The database is the application.",
+    "section": "sdks/rust",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/furrylist/bsky-furry-feed",
+    "aliases": [],
+    "title": "furrylist/bsky-furry-feed",
+    "url": "https://github.com/furrylist/bsky-furry-feed",
+    "description": "A BlueSky custom feed generator for furry content !",
+    "section": "bots-feeds",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/haileyok/cocoon",
+    "aliases": [],
+    "title": "haileyok/cocoon",
+    "url": "https://github.com/haileyok/cocoon",
+    "description": "An ATProtocol PDS (Personal Data Server) written in Go with a SQLite block and blob store.",
+    "section": "infrastructure",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/haileyok/phoebe",
+    "aliases": [],
+    "title": "haileyok/phoebe",
+    "url": "https://github.com/haileyok/phoebe",
+    "description": "A trust and safety agent that interacts with Osprey for investigation, real-time analysis, and prevention implementations.",
+    "section": "trust-safety",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/harveyrandall/bsky-cli",
+    "aliases": [],
+    "title": "harveyrandall/bsky-cli",
+    "url": "https://github.com/harveyrandall/bsky-cli",
+    "description": "A command-line client for Bluesky.",
+    "section": "sdks/typescript",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/hugeblank/grayhaze.live",
+    "aliases": [],
+    "title": "hugeblank/grayhaze.live",
+    "url": "https://github.com/hugeblank/grayhaze.live",
+    "description": "Live stream over ATProto.",
+    "section": "firehose",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/idreesinc/pokesky",
+    "aliases": [],
+    "title": "IdreesInc/PokeSky",
+    "url": "https://github.com/IdreesInc/PokeSky",
+    "description": "Catch Pokémon directly from the live Bluesky firehose!",
+    "section": "firehose",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/imlunahey/lunafications",
+    "aliases": [],
+    "title": "ImLunaHey/lunafications",
+    "url": "https://github.com/ImLunaHey/lunafications",
+    "description": "Bluesky bot that DMs you when you're blocked, added to lists, or when specific accounts post.",
+    "section": "firehose",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/indicaindependent/dispatch-line",
+    "aliases": [],
+    "title": "indicaindependent/dispatch-line",
+    "url": "https://github.com/indicaindependent/dispatch-line",
+    "description": "Autonomous prose-first one-post-a-day architecture for Bluesky — a daily self-contained conversation-starter that coins a named concept, built on measured…",
+    "section": "starters",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/itaru2622/bluesky-selfhost-env",
+    "aliases": [],
+    "title": "itaru2622/bluesky-selfhost-env",
+    "url": "https://github.com/itaru2622/bluesky-selfhost-env",
+    "description": "Bluesky self-hosting tool for easy deploy in anywhere.",
+    "section": "tools",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/jazware/atproto.tools",
+    "aliases": [],
+    "title": "jazware/atproto.tools",
+    "url": "https://github.com/jazware/atproto.tools",
+    "description": "A looking glass for the AT Proto Firehose.",
+    "section": "tools",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/jazware/vlpds",
+    "aliases": [],
+    "title": "jazware/vlpds",
+    "url": "https://github.com/jazware/vlpds",
+    "description": "Very Large PDS, a world-scale, incredibly efficient, incredibly resilient, atproto personal data server.",
+    "section": "infrastructure",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/jcalabro/shrike",
+    "aliases": [],
+    "title": "jcalabro/shrike",
+    "url": "https://github.com/jcalabro/shrike",
+    "description": "AT Protocol Library for Rust.",
+    "section": "sdks/rust",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/jediwright/local-first-social-native",
+    "aliases": [],
+    "title": "jediwright/local-first-social-native",
+    "url": "https://github.com/jediwright/local-first-social-native",
+    "description": "Native iOS/Android client for a local-first social network: Rust core on Automerge + Keyhive, UniFFI, SwiftUI/Compose, atproto identity.",
+    "section": "sdks/rust",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/julietshen/troposphere",
+    "aliases": [],
+    "title": "julietshen/troposphere",
+    "url": "https://github.com/julietshen/troposphere",
+    "description": "A self-hostable alternative to Ozone designed to work with Coop.",
+    "section": "trust-safety",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/l0ji/bluroma-py",
+    "aliases": [],
+    "title": "l0ji/bluroma-py",
+    "url": "https://github.com/l0ji/bluroma-py",
+    "description": "A Pleroma-like Bluesky client.",
+    "section": "sdks/python",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/lexicon-community/lexicon",
+    "aliases": [],
+    "title": "lexicon-community/lexicon",
+    "url": "https://github.com/lexicon-community/lexicon",
+    "description": "An ATProtocol community Lexicon.",
+    "section": "lexicons",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/lordporus/omnipost",
+    "aliases": [],
+    "title": "Lordporus/omnipost",
+    "url": "https://github.com/Lordporus/omnipost",
+    "description": "Autonomous cross-platform publishing syndicate for AI agents (X, Bluesky, LinkedIn, Threads) with zero API costs, CDP browser automation, vector carousels, and…",
+    "section": "sdks/python",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/lucid-softworks/akari",
+    "aliases": [],
+    "title": "lucid-softworks/akari",
+    "url": "https://github.com/lucid-softworks/akari",
+    "description": "An atproto client for ios, android, and web — the next version of akari.blue.",
+    "section": "sdks/typescript",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/lwojcik/github-action-feed-to-social-media",
+    "aliases": [],
+    "title": "lwojcik/github-action-feed-to-social-media",
+    "url": "https://github.com/lwojcik/github-action-feed-to-social-media",
+    "description": "Post latest RSS feed item to social media (Mastodon, Twitter, Discord, Slack, Bluesky...)",
+    "section": "bots-feeds",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/mackuba/blue_factory",
+    "aliases": [],
+    "title": "mackuba/blue_factory",
+    "url": "https://github.com/mackuba/blue_factory",
+    "description": "A simple Ruby server using Sinatra that serves Bluesky custom feeds. Mirror of: https://tangled.org/mackuba.eu/blue_factory.",
+    "section": "bots-feeds",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/mackuba/didkit",
+    "aliases": [],
+    "title": "mackuba/didkit",
+    "url": "https://github.com/mackuba/didkit",
+    "description": "A library for handling DID identifiers used in Bluesky AT Protocol. Mirror of: https://tangled.org/mackuba.eu/didkit.",
+    "section": "sdks/ruby",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/mackuba/minisky",
+    "aliases": [],
+    "title": "mackuba/minisky",
+    "url": "https://github.com/mackuba/minisky",
+    "description": "A minimal Ruby client of Bluesky/ATProto API. Mirror of: https://tangled.org/mackuba.eu/minisky.",
+    "section": "sdks/ruby",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/mackuba/sdk.blue",
+    "aliases": [],
+    "title": "mackuba/sdk.blue",
+    "url": "https://github.com/mackuba/sdk.blue",
+    "description": "A curated list of libraries & SDKs for the Bluesky API and AT Protocol. Mirror of: https://tangled.org/mackuba.eu/sdk.blue.",
+    "section": "sdks/ruby",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/mackuba/skyfall",
+    "aliases": [],
+    "title": "mackuba/skyfall",
+    "url": "https://github.com/mackuba/skyfall",
+    "description": "A Ruby gem for streaming data from the Bluesky/ATProto firehose. Mirror of: https://tangled.org/mackuba.eu/skyfall.",
+    "section": "firehose",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/marshalx/atproto",
+    "aliases": [],
+    "title": "MarshalX/atproto",
+    "url": "https://github.com/MarshalX/atproto",
+    "description": "Comprehensive, community-led Python SDK (synchronous and asynchronous).",
+    "section": "sdks/python",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/marshalx/bluesky-feed-generator",
+    "aliases": [],
+    "title": "MarshalX/bluesky-feed-generator",
+    "url": "https://github.com/MarshalX/bluesky-feed-generator",
+    "description": "🦋 Bluesky custom feed algorithms server in Python 🐍.",
+    "section": "bots-feeds",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/marukun712/stellar",
+    "aliases": [],
+    "title": "marukun712/stellar",
+    "url": "https://github.com/marukun712/stellar",
+    "description": "\"Stellarは、Blueskyの投稿に対して簡易的な絵文字リアクションを付けるための、シンプルなLexicon・仕様群です。\".",
+    "section": "lexicons",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/mary-ext/bluesky-embed",
+    "aliases": [],
+    "title": "mary-ext/bluesky-embed",
+    "url": "https://github.com/mary-ext/bluesky-embed",
+    "description": "Custom element for embedding Bluesky posts and profile feeds.",
+    "section": "bots-feeds",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/mary-ext/boat",
+    "aliases": [],
+    "title": "mary-ext/boat",
+    "url": "https://github.com/mary-ext/boat",
+    "description": "Handy online tools for AT Protocol.",
+    "section": "tools",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/masterj93/atprotokit",
+    "aliases": [],
+    "title": "MasterJ93/ATProtoKit",
+    "url": "https://github.com/MasterJ93/ATProtoKit",
+    "description": "A straightforward solution for using the AT Protocol and Bluesky, written in Swift.",
+    "section": "lexicons",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/mattn/bsky",
+    "aliases": [],
+    "title": "mattn/bsky",
+    "url": "https://github.com/mattn/bsky",
+    "description": "A cli application for bluesky social.",
+    "section": "tools",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/mike10010100/skyauth",
+    "aliases": [],
+    "title": "mike10010100/skyauth",
+    "url": "https://github.com/mike10010100/skyauth",
+    "description": "Pure safe Rust (#![forbid(unsafe_code)]) AT Protocol OAuth 2.1 client library with RFC 9449 DPoP, RFC 9126 PAR, RFC 7636 PKCE & formal mathematical…",
+    "section": "sdks/rust",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/mnogu/chitose",
+    "aliases": [],
+    "title": "mnogu/chitose",
+    "url": "https://github.com/mnogu/chitose",
+    "description": "Python client library for the AT Protocol (Bluesky).",
+    "section": "sdks/python",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/nao1215/social-terminal-clients",
+    "aliases": [],
+    "title": "nao1215/social-terminal-clients",
+    "url": "https://github.com/nao1215/social-terminal-clients",
+    "description": "Bluesky, Misskey, Mastodon and Nostr clients for the terminal, with pictures and videos inline.",
+    "section": "sdks/rust",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/natepmay/hose-race",
+    "aliases": [],
+    "title": "natepmay/hose-race",
+    "url": "https://github.com/natepmay/hose-race",
+    "description": "Racing on the Bluesky firehose.",
+    "section": "firehose",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/ndimensional/atproto-oauth-client-cloudflare-workers",
+    "aliases": [],
+    "title": "nDimensional/atproto-oauth-client-cloudflare-workers",
+    "url": "https://github.com/nDimensional/atproto-oauth-client-cloudflare-workers",
+    "description": "ATProto OAuth Client for Cloudflare Workers.",
+    "section": "sdks/typescript",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/ngerakines/atproto-rs",
+    "aliases": [],
+    "title": "ngerakines/atproto-rs",
+    "url": "https://github.com/ngerakines/atproto-rs",
+    "description": "A suite of libraries, tools, and daemons for atproto.",
+    "section": "sdks/rust",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/nhack/hemel",
+    "aliases": [],
+    "title": "nhack/hemel",
+    "url": "https://github.com/nhack/hemel",
+    "description": "Hemel: a terminal client for Bluesky, built around code snippets. Releases and issues; the source is not here.",
+    "section": "sdks/ruby",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/nickmorell/bifrost",
+    "aliases": [],
+    "title": "nickmorell/bifrost",
+    "url": "https://github.com/nickmorell/bifrost",
+    "description": "A native desktop client for Bluesky and the AT Protocol, written in Rust with iced. Fast, private and free on Windows, macOS and Linux, with no telemetry and…",
+    "section": "sdks/rust",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/notjuliet/cleanfollow-bsky",
+    "aliases": [],
+    "title": "notjuliet/cleanfollow-bsky",
+    "url": "https://github.com/notjuliet/cleanfollow-bsky",
+    "description": "Hidden accounts unfollow tool for Bluesky.",
+    "section": "tools",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/opencoredev/social-sdk",
+    "aliases": [],
+    "title": "opencoredev/social-sdk",
+    "url": "https://github.com/opencoredev/social-sdk",
+    "description": "Typed TypeScript SDK for direct and managed social platform integrations, with capability checks, explicit outcomes, and deterministic testing.",
+    "section": "sdks/typescript",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/pirhoo/trotsky",
+    "aliases": [],
+    "title": "pirhoo/trotsky",
+    "url": "https://github.com/pirhoo/trotsky",
+    "description": "🔨 A type-safe Javascript library to build automation at the top of ATProto/Bluesky API.",
+    "section": "sdks/typescript",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/pirmax/bluesky-oauth-nextjs",
+    "aliases": [],
+    "title": "pirmax/bluesky-oauth-nextjs",
+    "url": "https://github.com/pirmax/bluesky-oauth-nextjs",
+    "description": "Full-stack boilerplate for Bluesky (AT Protocol) OAuth sign-in with Next.js, Prisma, PostgreSQL and iron-session. Clone, configure, sign in.",
+    "section": "starters",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/rdmurphy/atproto-openapi-types",
+    "aliases": [],
+    "title": "rdmurphy/atproto-openapi-types",
+    "url": "https://github.com/rdmurphy/atproto-openapi-types",
+    "description": "OpenAPI types for the AT Protocol generated according to the AT Protocol Specification by converting/translating the lexicon specs into OpenAPI types.",
+    "section": "lexicons",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/rdmurphy/atproto-starter-kit-deno",
+    "aliases": [],
+    "title": "rdmurphy/atproto-starter-kit-deno",
+    "url": "https://github.com/rdmurphy/atproto-starter-kit-deno",
+    "description": "A basic setup for interacting with Bluesky via ATProtocol written in TypeScript and Deno.",
+    "section": "starters",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/ruggsea/bluesky-firehose-py",
+    "aliases": [],
+    "title": "ruggsea/bluesky-firehose-py",
+    "url": "https://github.com/ruggsea/bluesky-firehose-py",
+    "description": "A Python library/CLI for collecting and archiving posts from the Bluesky social network using the Jetstream API.",
+    "section": "sdks/python",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/seanvelasco/usky.app",
+    "aliases": [],
+    "title": "seanvelasco/usky.app",
+    "url": "https://github.com/seanvelasco/usky.app",
+    "description": "Web client for Bluesky using Solid.js.",
+    "section": "sdks/typescript",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/shreyanjain9/xrpc",
+    "aliases": [],
+    "title": "ShreyanJain9/xrpc",
+    "url": "https://github.com/ShreyanJain9/xrpc",
+    "description": "A small library for working with XRPC requests from Ruby, designed for use as part of Bskyrb.",
+    "section": "sdks/ruby",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/skiniks/mta-alerts-bot",
+    "aliases": [],
+    "title": "skiniks/mta-alerts-bot",
+    "url": "https://github.com/skiniks/mta-alerts-bot",
+    "description": "A Bluesky bot that monitors NYC's MTA subway service alerts and shares updates to @mtaalerts.bsky.social.",
+    "section": "bots-feeds",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/skydeval/farsight",
+    "aliases": [],
+    "title": "skydeval/farsight",
+    "url": "https://github.com/skydeval/farsight",
+    "description": "A self-hosted index of public block records on the AT Protocol network, with an API.",
+    "section": "sdks/rust",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/skywatch-bsky/skywatch-automod",
+    "aliases": [],
+    "title": "skywatch-bsky/skywatch-automod",
+    "url": "https://github.com/skywatch-bsky/skywatch-automod",
+    "description": "Skywatch Automod is the public release of automoderation software used by skywatch.blue on the Bluesky Network.",
+    "section": "trust-safety",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/smalls1652/atprotolib-rs",
+    "aliases": [],
+    "title": "Smalls1652/atprotolib-rs",
+    "url": "https://github.com/Smalls1652/atprotolib-rs",
+    "description": "Rust library for ATProtocol types.",
+    "section": "sdks/rust",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/snarfed/granary",
+    "aliases": [],
+    "title": "snarfed/granary",
+    "url": "https://github.com/snarfed/granary",
+    "description": "💬 The social web translator.",
+    "section": "bots-feeds",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/sndcds/kulturbytes-social",
+    "aliases": [],
+    "title": "sndcds/kulturbytes-social",
+    "url": "https://github.com/sndcds/kulturbytes-social",
+    "description": "Open-source Python CLI for publishing generic JSON/API content to Facebook, Instagram, Mastodon and Bluesky.",
+    "section": "sdks/python",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/snood1205/arroba",
+    "aliases": [],
+    "title": "snood1205/arroba",
+    "url": "https://github.com/snood1205/arroba",
+    "description": "Unofficial client for ATProto.",
+    "section": "sdks/ruby",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/socialdept/protobroker",
+    "aliases": [],
+    "title": "socialdept/protobroker",
+    "url": "https://github.com/socialdept/protobroker",
+    "description": "Run confidential AT Protocol OAuth clients on local domains without a tunnel.",
+    "section": "sdks/typescript",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/spirallex/rust-pds-cloudflare",
+    "aliases": [],
+    "title": "Spirallex/rust-pds-cloudflare",
+    "url": "https://github.com/Spirallex/rust-pds-cloudflare",
+    "description": "GitHub template: deploy a Rust AT Protocol PDS (stelyph-core) to Cloudflare Workers.",
+    "section": "starters",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/sprksocial/atp",
+    "aliases": [],
+    "title": "sprksocial/atp",
+    "url": "https://github.com/sprksocial/atp",
+    "description": "Suite of AT Protocol TypeScript libraries built on web standards.",
+    "section": "sdks/typescript",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/sprksocial/client",
+    "aliases": [],
+    "title": "sprksocial/client",
+    "url": "https://github.com/sprksocial/client",
+    "description": "Open Source TikTok alternative built on AT Protocol.",
+    "section": "tools",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/sprksocial/server",
+    "aliases": [],
+    "title": "sprksocial/server",
+    "url": "https://github.com/sprksocial/server",
+    "description": "Spark Social AppView Server.",
+    "section": "lexicons",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/tfederman/pysky",
+    "aliases": [],
+    "title": "tfederman/pysky",
+    "url": "https://github.com/tfederman/pysky",
+    "description": "A Bluesky API library focused on quality of life application-level features.",
+    "section": "sdks/python",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/tomcasavant/socialsync",
+    "aliases": [],
+    "title": "TomCasavant/SocialSync",
+    "url": "https://github.com/TomCasavant/SocialSync",
+    "description": "Uses mastodon API to attempt to follow your Bluesky follows (via bsky.brid.gy) and Threads follows.",
+    "section": "sdks/python",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/trueberryless/awesome-atproto",
+    "aliases": [],
+    "title": "trueberryless/awesome-atproto",
+    "url": "https://github.com/trueberryless/awesome-atproto",
+    "description": "A curated, auto-updating list of awesome resources, apps, libraries, and developer tools for the AT Protocol (atproto).",
+    "section": "sdks/typescript",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/truewire-dev/bluesky",
+    "aliases": [],
+    "title": "truewire-dev/bluesky",
+    "url": "https://github.com/truewire-dev/bluesky",
+    "description": "Typed, validated clients for Bluesky's public API and the Jetstream firehose, in Python, TypeScript and Rust. Generated by Truewire from recorded wire examples.",
+    "section": "sdks/python",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/tylersayshi/prototypey",
+    "aliases": [],
+    "title": "tylersayshi/prototypey",
+    "url": "https://github.com/tylersayshi/prototypey",
+    "description": "Atproto lexicon typescript toolkit.",
+    "section": "lexicons",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/uabluerail/indexer",
+    "aliases": [],
+    "title": "uabluerail/indexer",
+    "url": "https://github.com/uabluerail/indexer",
+    "description": "ATproto PDS indexer.",
+    "section": "firehose",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/usounds/skyblur",
+    "aliases": [],
+    "title": "usounds/Skyblur",
+    "url": "https://github.com/usounds/Skyblur",
+    "description": "Spoiler Protection tool for Bluesky build with AT Protocol.",
+    "section": "tools",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/verdverm/atmunge",
+    "aliases": [],
+    "title": "verdverm/atmunge",
+    "url": "https://github.com/verdverm/atmunge",
+    "description": "ATProtocol tool to backfill, mirror, explore, and analyze the network.",
+    "section": "tools",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/zetaphor/pui",
+    "aliases": [],
+    "title": "Zetaphor/pui",
+    "url": "https://github.com/Zetaphor/pui",
+    "description": "A TUI client for picosky.",
+    "section": "sdks/python",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:github.com/zoedsoupe/proto_rune",
+    "aliases": [],
+    "title": "zoedsoupe/proto_rune",
+    "url": "https://github.com/zoedsoupe/proto_rune",
+    "description": "ATProtocol and Bluesky framework for Elixir, make bots, labelers, app views and more.",
+    "section": "trust-safety",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:npmx.dev",
+    "aliases": [],
+    "title": "npmx",
+    "url": "https://npmx.dev",
+    "description": "A fast, modern browser for the npm registry. Search, browse, and explore packages with a modern interface.",
+    "section": "apps/developer",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:pkg.go.dev/github.com/bluesky-social/indigo/cmd/relay",
+    "aliases": [],
+    "title": "atproto-relay-node",
+    "url": "https://pkg.go.dev/github.com/bluesky-social/indigo/cmd/relay",
+    "description": "Documentation on how to run a full network relay (BGS).",
+    "section": "infrastructure",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "url:web.plc.directory",
+    "aliases": [],
+    "title": "plc.directory",
+    "url": "https://web.plc.directory",
+    "description": "The official registry and resolution server for did:plc identities, used to map DIDs to their current handles, public keys, and PDS endpoints.",
+    "section": "identity",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  }
+]
