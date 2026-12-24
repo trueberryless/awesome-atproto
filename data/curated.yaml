@@ -140,6 +140,12 @@ includes:
     title: ATproto Ruby SDK
     description: A set of Ruby gems for interacting with and building on the Bluesky APIs and the AT Protocol.
 
+  # Productivity
+  - url: https://settosend.com
+    section: apps/productivity
+    title: Set to Send
+    description: Schedules Bluesky posts and threads, with a calendar, approvals, an API and an MCP server.
+
   # Community
   - url: https://github.com/bluesky-social/atproto/discussions
     section: community
