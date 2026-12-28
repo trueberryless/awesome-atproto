@@ -15,6 +15,21 @@
     }
   },
   {
+    "id": "atstore:at://did:plc:2buhp6otzgzw7qkifskltu2h/fyi.atstore.listing.detail/3n5gwblzujs2s",
+    "aliases": [
+      "url:settosend.com"
+    ],
+    "title": "Set to Send",
+    "url": "https://settosend.com",
+    "description": "Schedules Bluesky posts and threads, with a calendar, approvals, an API and an MCP server.",
+    "section": "apps/productivity",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-28"
+    }
+  },
+  {
     "id": "atstore:at://did:plc:4yvwfwxfz5sney4twepuzdu7/fyi.atstore.listing.detail/3ml2bxdff2kv7",
     "aliases": [
       "url:germnetwork.com"
@@ -295,9 +310,10 @@
     "description": "Collaborative project management built on the AT Protocol.",
     "section": "apps/productivity",
     "flags": [],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -370,9 +386,10 @@
     "description": "Share what you're up to.",
     "section": "apps/social",
     "flags": [],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -568,6 +585,21 @@
     "status": "listed",
     "since": {
       "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:iwhuynr6mm6xxuh25o4do2tx/fyi.atstore.listing.detail/3mkyjnnjmj252",
+    "aliases": [
+      "url:teal.fm"
+    ],
+    "title": "teal.fm",
+    "url": "https://teal.fm",
+    "description": "Your music, beautifully tracked. All yours (soon).",
+    "section": "apps/audio-video",
+    "flags": [],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-28"
     }
   },
   {
@@ -796,21 +828,6 @@
     }
   },
   {
-    "id": "atstore:at://did:plc:q2fua5gykeuir2hs2gkssygo/games.atmosphere.define/skytamari",
-    "aliases": [
-      "url:skytamari.samantha.wiki"
-    ],
-    "title": "Skytamari",
-    "url": "https://skytamari.samantha.wiki",
-    "description": "Roll up your Bluesky follows into a growing ball.",
-    "section": "apps/games",
-    "flags": [],
-    "status": "candidate",
-    "since": {
-      "candidate": "2026-12-22"
-    }
-  },
-  {
     "id": "atstore:at://did:plc:qoti4acfmc5wg6zzmtix6hse/fyi.atstore.listing.detail/3mqpstfiimsuz",
     "aliases": [
       "url:gainforest.app"
@@ -886,6 +903,23 @@
     }
   },
   {
+    "id": "atstore:at://did:plc:sna3qx44beg2mb5fao44gsxh/games.atmosphere.define/skytamari",
+    "aliases": [
+      "atstore:at://did:plc:q2fua5gykeuir2hs2gkssygo/games.atmosphere.define/skytamari",
+      "url:skytamari.samantha.wiki"
+    ],
+    "title": "Skytamari",
+    "url": "https://skytamari.samantha.wiki",
+    "description": "Katamari Damacy for your Bluesky: roll up everyone you follow, each as big as their follower count. No login, just a handle.",
+    "section": "apps/games",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
+    }
+  },
+  {
     "id": "atstore:at://did:plc:tgqpjtx2hoixdrlvbujlt2f7/fyi.atstore.listing.detail/3mkjtmc5zhk3s",
     "aliases": [
       "url:fluxapp.blue"
@@ -894,6 +928,21 @@
     "url": "https://fluxapp.blue",
     "description": "A calm, beautiful Bluesky client app for iOS.",
     "section": "apps/other",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "atstore:at://did:plc:u5zp7npt5kpueado77kuihyz/fyi.atstore.listing.detail/3mknyydlui2jc",
+    "aliases": [
+      "url:npmx.dev"
+    ],
+    "title": "npmx",
+    "url": "https://npmx.dev",
+    "description": "A fast, modern browser for the npm registry. Search, browse, and explore packages with a modern interface.",
+    "section": "apps/developer",
     "flags": [],
     "status": "listed",
     "since": {
@@ -985,9 +1034,10 @@
     "description": "Post, play, code, write: your pet eats it all.",
     "section": "apps/games",
     "flags": [],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1015,9 +1065,10 @@
     "description": "3rd party Android client for Bluesky.",
     "section": "apps/other",
     "flags": [],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1060,9 +1111,10 @@
     "flags": [
       "crate"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1075,9 +1127,10 @@
     "flags": [
       "crate"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1090,9 +1143,10 @@
     "flags": [
       "crate"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1105,9 +1159,10 @@
     "flags": [
       "crate"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1120,9 +1175,10 @@
     "flags": [
       "crate"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1135,9 +1191,10 @@
     "flags": [
       "crate"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1150,9 +1207,10 @@
     "flags": [
       "crate"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1165,9 +1223,10 @@
     "flags": [
       "crate"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1180,9 +1239,10 @@
     "flags": [
       "crate"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1195,9 +1255,10 @@
     "flags": [
       "crate"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1210,9 +1271,10 @@
     "flags": [
       "crate"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1225,9 +1287,10 @@
     "flags": [
       "crate"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1240,9 +1303,10 @@
     "flags": [
       "crate"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1255,9 +1319,10 @@
     "flags": [
       "crate"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1270,9 +1335,10 @@
     "flags": [
       "crate"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1285,9 +1351,10 @@
     "flags": [
       "crate"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1300,9 +1367,10 @@
     "flags": [
       "crate"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1315,9 +1383,10 @@
     "flags": [
       "crate"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1344,9 +1413,10 @@
     "description": "Taproot - All-in-one AT Protocol Explorer A comprehensive web-based explorer for the atproto ecosystem. View, explore, and interact with AT Protocol data…",
     "section": "infrastructure",
     "flags": [],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1452,9 +1522,10 @@
     "description": "Social bookmarking service built on the AT Protocol.",
     "section": "apps/productivity",
     "flags": [],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1465,9 +1536,10 @@
     "description": "A fast, safe, and efficient CBOR serialization library for Swift on any platform.",
     "section": "sdks/swift",
     "flags": [],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1564,9 +1636,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1597,9 +1670,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1626,9 +1700,10 @@
     "description": "Your own opinionated personal feed.",
     "section": "infrastructure",
     "flags": [],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1643,9 +1718,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1721,6 +1797,24 @@
     }
   },
   {
+    "id": "gh:1123865291",
+    "aliases": [
+      "atstore:at://did:plc:6teuhlkizzebk6wdp42633el/fyi.atstore.listing.detail/3mlqxv7swlsee",
+      "npm:@aturi.to/waypoints",
+      "npm:@aturi.to/waypoints-react",
+      "url:aturi.to"
+    ],
+    "title": "Aturi",
+    "url": "https://aturi.to",
+    "description": "Switch clients, share universal links, browse any PDS.",
+    "section": "apps/productivity",
+    "flags": [],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
     "id": "gh:1124938076",
     "aliases": [
       "npm:@cogitator-ai/channels"
@@ -1732,9 +1826,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1746,7 +1841,7 @@
     ],
     "title": "Skyreader",
     "url": "https://skyreader.app",
-    "description": "Read everything from everywhere. Make sense of it all.",
+    "description": "One calm place for your feeds, saved articles and highlights.",
     "section": "tools",
     "flags": [
       "cli",
@@ -1770,9 +1865,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1783,9 +1879,10 @@
     "description": "Open-source social media scheduler built for AI agents and the teams behind them. Create, schedule and publish posts to every network through MCP or the REST…",
     "section": "infrastructure",
     "flags": [],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1842,9 +1939,10 @@
       "cli",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1875,9 +1973,10 @@
     "flags": [
       "crate"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1892,9 +1991,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1910,9 +2010,10 @@
       "cli",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1927,9 +2028,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1962,9 +2064,10 @@
       "cli",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1984,6 +2087,34 @@
     "status": "listed",
     "since": {
       "listed": "2026-12-22"
+    }
+  },
+  {
+    "id": "gh:1175196449",
+    "aliases": [
+      "npm:@ewanc26/atproto",
+      "npm:@ewanc26/bismuth",
+      "npm:@ewanc26/geode",
+      "npm:@ewanc26/jasper",
+      "npm:@ewanc26/malachite",
+      "npm:@ewanc26/opal",
+      "npm:@ewanc26/rock-tumbl",
+      "npm:@ewanc26/supporters",
+      "npm:@ewanc26/svelte-standard-site",
+      "npm:@ewanc26/tangled-sync",
+      "npm:@ewanc26/tid"
+    ],
+    "title": "ewanc26/pkgs",
+    "url": "https://github.com/ewanc26/pkgs",
+    "description": "My pkgs monorepo.",
+    "section": "lexicons",
+    "flags": [
+      "cli",
+      "npm"
+    ],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-28"
     }
   },
   {
@@ -2014,9 +2145,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -2036,9 +2168,10 @@
       "cli",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -2062,9 +2195,10 @@
     "description": "A terminal-only Bluesky / AT Proto client written in Fortran, with an asm/Rust native firehose decoder for the relay-raw stream. Dither image composer. DM…",
     "section": "tools",
     "flags": [],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -2104,9 +2238,10 @@
     "description": "Official Publora skills for AI agents: post and schedule to LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon and Telegram from…",
     "section": "sdks/python",
     "flags": [],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -2138,9 +2273,10 @@
       "cli",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -2171,9 +2307,10 @@
       "cli",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -2203,9 +2340,28 @@
     "description": "A collection of ATProtocol agent skills.",
     "section": "sdks/python",
     "flags": [],
+    "status": "listed",
+    "since": {
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
+    }
+  },
+  {
+    "id": "gh:1226644151",
+    "aliases": [
+      "npm:@upload-post/mcp"
+    ],
+    "title": "Upload-Post/upload-post-mcp",
+    "url": "https://github.com/Upload-Post/upload-post-mcp",
+    "description": "Model Context Protocol (MCP) server for Upload-Post — publish, schedule, analyze and manage social media from any MCP-compatible AI agent.",
+    "section": "tools",
+    "flags": [
+      "cli",
+      "npm"
+    ],
     "status": "candidate",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-28"
     }
   },
   {
@@ -2250,9 +2406,10 @@
     "description": "OpenXiv is an AT Protocol preprint server with source-based submissions, public provenance, typed endorsements, OAI-PMH, and Bluesky federation.",
     "section": "infrastructure",
     "flags": [],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -2295,9 +2452,10 @@
     "description": "Celebrating sites built with Nuxt in the wild.",
     "section": "firehose",
     "flags": [],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -2327,9 +2485,10 @@
       "cli",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -2340,9 +2499,10 @@
     "description": "Self-hosted, open-source social listening — track what people say about you across Hacker News, Reddit, Mastodon, Bluesky & RSS, with sentiment & themes. No…",
     "section": "infrastructure",
     "flags": [],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -2357,9 +2517,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -2399,9 +2560,10 @@
     "description": "Open-source social media scheduler: plan, cross-post and publish to Mastodon, Bluesky, Instagram, TikTok and more. Hosted or self-hosted with Docker.",
     "section": "infrastructure",
     "flags": [],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -2429,9 +2591,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -2442,9 +2605,10 @@
     "description": "Self-hosted RSS feed cross-poster. Route items from RSS, Atom, and JSON feeds to Mastodon, Bluesky, micro.blog, Matrix, Discord, generic webhooks, and email…",
     "section": "infrastructure",
     "flags": [],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -2587,8 +2751,8 @@
     "aliases": [
       "url:github.com/opencoredev/social-sdk"
     ],
-    "title": "opencoredev/social-sdk",
-    "url": "https://github.com/opencoredev/social-sdk",
+    "title": "polishedsh/social-sdk",
+    "url": "https://github.com/polishedsh/social-sdk",
     "description": "Typed TypeScript SDK for direct and managed social platform integrations, with capability checks, explicit outcomes, and deterministic testing.",
     "section": "identity",
     "flags": [],
@@ -2705,9 +2869,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -2769,9 +2934,28 @@
     "flags": [
       "npm"
     ],
+    "status": "listed",
+    "since": {
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
+    }
+  },
+  {
+    "id": "gh:1416707072",
+    "aliases": [
+      "npm:postflare"
+    ],
+    "title": "FerdiKT/postflare",
+    "url": "https://github.com/FerdiKT/postflare",
+    "description": "Postiz-inspired, Cloudflare-native social media scheduler: Workers + D1 + R2 + Workflows, runs on the free plan. 36 platforms, workspaces, analytics, CLI and…",
+    "section": "infrastructure",
+    "flags": [
+      "cli",
+      "npm"
+    ],
     "status": "candidate",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-28"
     }
   },
   {
@@ -2798,9 +2982,10 @@
     "description": "Open-source social media manager for teams. Schedule one post to 11 networks, hold approvals, and answer comments and DMs in one inbox. Self-host with Docker…",
     "section": "infrastructure",
     "flags": [],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -2926,9 +3111,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -2939,9 +3125,10 @@
     "description": "Public Discord utility bot with a range of commands, but with a focus on integration of other platforms (YouTube, Twitch, Bluesky, ...) for sending…",
     "section": "bots-feeds",
     "flags": [],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -2957,9 +3144,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -2998,9 +3186,10 @@
     "description": "Experiment orchestration and data acquisition.",
     "section": "sdks/python",
     "flags": [],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -3011,9 +3200,10 @@
     "description": "A .NET implementation of decentralized identifiers and verifiable credentials, some associated protocols and cryptographic routines.",
     "section": "infrastructure",
     "flags": [],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -3024,9 +3214,10 @@
     "description": "OAuth 2.1 request authentication.",
     "section": "identity",
     "flags": [],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -3071,9 +3262,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -3088,9 +3280,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -3101,9 +3294,10 @@
     "description": "Open source, self-hosted social media management and scheduler. Publish to Facebook, X, Mastodon, Bluesky and Pixelfed from your own server.",
     "section": "infrastructure",
     "flags": [],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -3114,9 +3308,10 @@
     "description": "🐦️💬 Expand Twitter, Instagram, Reddit, Bluesky, Hacker News, Threads, YouTube Shorts, Dribbble, and TikTok links in Telegram chats & channels (with inline…",
     "section": "bots-feeds",
     "flags": [],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -3161,9 +3356,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -3174,9 +3370,10 @@
     "description": "Stream Daemon is an open-source automation tool for live streamers and creators. It monitors Twitch, YouTube, Kick, and more, posting live updates to Mastodon…",
     "section": "sdks/python",
     "flags": [],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -3226,9 +3423,10 @@
     "description": "Streamlined Design, Maximum Control.",
     "section": "apps/other",
     "flags": [],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -3256,9 +3454,10 @@
     "description": "🦋 AT Protocol & Bluesky SDK for Flutter & Dart 💙.",
     "section": "sdks/dart",
     "flags": [],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -3269,9 +3468,10 @@
     "description": "Kotlin Multiplatform bindings for Bluesky.",
     "section": "sdks/jvm",
     "flags": [],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -3282,9 +3482,10 @@
     "description": "Use this action to send a post to Bluesky Social from GitHub actions workflow.",
     "section": "sdks/dart",
     "flags": [],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -3308,9 +3509,10 @@
     "description": "Summarize the top 30 most popular arXiv papers on Reddit, Hacker News and Hugging Face in the last 30 days. And post them to Slack, Twitter and Bluesky.",
     "section": "sdks/python",
     "flags": [],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -3324,9 +3526,10 @@
     "description": "A 3rd party Bluesky client that's absolutely jam-packed with features.",
     "section": "apps/other",
     "flags": [],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -3377,9 +3580,10 @@
     "description": "Did:plc & atproto handle tracker.",
     "section": "sdks/swift",
     "flags": [],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -3406,9 +3610,10 @@
     "description": "Sky.app is a great way to use Bluesky Social on MacOS, featuring keyboard shortcuts, Dark Mode Sync, and notification badges.",
     "section": "sdks/swift",
     "flags": [],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -3522,9 +3727,10 @@
     "description": "A Bluesky bot that posts trending repositories on GitHub.",
     "section": "bots-feeds",
     "flags": [],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -3582,9 +3788,10 @@
     "description": "Instantly find and follow the same users from your Twitter follows on Bluesky.",
     "section": "apps/other",
     "flags": [],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -3705,9 +3912,10 @@
     "flags": [
       "template"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -3845,9 +4053,10 @@
     "description": "FixTweetBot is a Discord bot that fixes social media embeds, using online services (such as FxTwitter).",
     "section": "bots-feeds",
     "flags": [],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -3899,9 +4108,10 @@
     "description": "The original ADS-B Twitter bot: posts a note and a map whenever an aircraft passes overhead, using a local ADS-B receiver.",
     "section": "bots-feeds",
     "flags": [],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -3965,9 +4175,10 @@
       "cli",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -4056,9 +4267,10 @@
       "npm",
       "template"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -4140,9 +4352,10 @@
     "description": "Bluesky API Client with OGP generator.",
     "section": "apps/other",
     "flags": [],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -4208,9 +4421,10 @@
     "description": "A federated link aggregator. Your frontpage to the internet.",
     "section": "apps/news",
     "flags": [],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -4221,9 +4435,10 @@
     "description": "Collect public data from social media APIs. Supports the official APIs of Bluesky, Facebook, GitHub, Hacker News, Kick, Mastodon, Pinterest, Stack Exchange…",
     "section": "tools",
     "flags": [],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -4256,9 +4471,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -4273,9 +4489,10 @@
     "flags": [
       "crate"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -4373,9 +4590,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -4436,9 +4654,10 @@
     "description": "The free, open-source alternative to Meetup. Create groups and events for your community — no fees, no ads, community-owned forever.",
     "section": "apps/community",
     "flags": [],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -4491,9 +4710,10 @@
     "description": "Implementation-neutral test data for atproto.",
     "section": "sdks/python",
     "flags": [],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -4552,9 +4772,10 @@
     "description": "Decentralized oekaki BBS on AT Protocol.",
     "section": "apps/photo",
     "flags": [],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -4599,9 +4820,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -4617,9 +4839,10 @@
       "cli",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -4630,9 +4853,10 @@
     "description": "Multi-service social client for macOS and iOS.",
     "section": "sdks/swift",
     "flags": [],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -4729,9 +4953,10 @@
     "description": "A Matrix-Bluesky DM puppeting bridge.",
     "section": "sdks/go",
     "flags": [],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -4758,9 +4983,10 @@
     "description": "Bluesky firehose visualized in a Matrix-style rain.",
     "section": "firehose",
     "flags": [],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -4824,9 +5050,10 @@
       "cli",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -4993,9 +5220,10 @@
       "crate",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -5111,9 +5339,10 @@
     "description": "See webpage discussions from Bluesky and Are.na in context.",
     "section": "apps/productivity",
     "flags": [],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -5127,9 +5356,10 @@
     "description": "A lightweight native Bluesky client for power users. Supports Windows 95/98 - 11.",
     "section": "apps/other",
     "flags": [],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -5156,9 +5386,10 @@
     "description": "A frontend for your PDS.",
     "section": "infrastructure",
     "flags": [],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -5258,9 +5489,25 @@
     "description": "An Elixir toolkit for the AT Protocol.",
     "section": "sdks/elixir",
     "flags": [],
+    "status": "listed",
+    "since": {
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
+    }
+  },
+  {
+    "id": "npm:@aendra/bluemoji",
+    "aliases": [],
+    "title": "@aendra/bluemoji",
+    "url": "https://npmx.dev/package/@aendra/bluemoji",
+    "description": "Client library for Bluemoji (moji.blue).",
+    "section": "sdks/typescript",
+    "flags": [
+      "npm"
+    ],
     "status": "candidate",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-28"
     }
   },
   {
@@ -5274,9 +5521,10 @@
       "cli",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -5289,9 +5537,25 @@
     "flags": [
       "npm"
     ],
+    "status": "listed",
+    "since": {
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
+    }
+  },
+  {
+    "id": "npm:@atcute/space-client",
+    "aliases": [],
+    "title": "@atcute/space-client",
+    "url": "https://npmx.dev/package/@atcute/space-client",
+    "description": "Cross-PDS reader, syncer, and credential utilities for AT Protocol spaces.",
+    "section": "sdks/typescript",
+    "flags": [
+      "npm"
+    ],
     "status": "candidate",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-28"
     }
   },
   {
@@ -5304,9 +5568,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -5319,9 +5584,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -5334,24 +5600,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
-    }
-  },
-  {
-    "id": "npm:@bernierllc/social-media-manager",
-    "aliases": [],
-    "title": "@bernierllc/social-media-manager",
-    "url": "https://npmx.dev/package/@bernierllc/social-media-manager",
-    "description": "Platform-agnostic social media orchestration service for multi-platform posting with content transformation and scheduling.",
-    "section": "sdks/typescript",
-    "flags": [
-      "npm"
-    ],
-    "status": "candidate",
-    "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -5364,9 +5616,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -5379,9 +5632,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -5394,9 +5648,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -5409,9 +5664,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -5424,9 +5680,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -5440,9 +5697,10 @@
       "cli",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -5456,9 +5714,10 @@
       "cli",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -5472,9 +5731,10 @@
       "cli",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -5487,9 +5747,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -5502,9 +5763,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -5517,9 +5779,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -5532,9 +5795,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -5547,9 +5811,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -5562,9 +5827,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -5577,9 +5843,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -5592,9 +5859,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -5607,9 +5875,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -5623,9 +5892,10 @@
       "cli",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -5638,9 +5908,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -5653,9 +5924,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -5669,9 +5941,10 @@
       "cli",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -5685,9 +5958,10 @@
       "cli",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -5700,9 +5974,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -5715,9 +5990,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -5730,9 +6006,56 @@
     "flags": [
       "npm"
     ],
+    "status": "listed",
+    "since": {
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
+    }
+  },
+  {
+    "id": "npm:@waow.tech/lore",
+    "aliases": [],
+    "title": "@waow.tech/lore",
+    "url": "https://npmx.dev/package/@waow.tech/lore",
+    "description": "Agent memory as markdown files in your atproto spaces instead of a folder on one machine. a pi extension.",
+    "section": "sdks/typescript",
+    "flags": [
+      "npm"
+    ],
     "status": "candidate",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-28"
+    }
+  },
+  {
+    "id": "npm:@webquilting/cli",
+    "aliases": [],
+    "title": "@webquilting/cli",
+    "url": "https://npmx.dev/package/@webquilting/cli",
+    "description": "Standalone CLI and zero-stack local workbench for authoring Webquilting patches, sources, and themes.",
+    "section": "tools",
+    "flags": [
+      "cli",
+      "npm"
+    ],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-28"
+    }
+  },
+  {
+    "id": "npm:@webquilting/patch-kit",
+    "aliases": [],
+    "title": "@webquilting/patch-kit",
+    "url": "https://npmx.dev/package/@webquilting/patch-kit",
+    "description": "Client SDK, authoring types, and inspector stylesheet for Webquilting tiles.",
+    "section": "sdks/typescript",
+    "flags": [
+      "npm"
+    ],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-28"
     }
   },
   {
@@ -5746,9 +6069,10 @@
       "cli",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -5762,9 +6086,10 @@
       "cli",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -5777,9 +6102,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -5793,9 +6119,10 @@
       "cli",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -5808,9 +6135,25 @@
     "flags": [
       "npm"
     ],
+    "status": "listed",
+    "since": {
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
+    }
+  },
+  {
+    "id": "npm:n8n-nodes-multi-upload-tool",
+    "aliases": [],
+    "title": "n8n-nodes-multi-upload-tool",
+    "url": "https://npmx.dev/package/n8n-nodes-multi-upload-tool",
+    "description": "N8n community node for Multi Upload Tool — post videos and images to TikTok, YouTube, Instagram, Facebook, Pinterest, LinkedIn, Bluesky and more.",
+    "section": "sdks/typescript",
+    "flags": [
+      "npm"
+    ],
     "status": "candidate",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-28"
     }
   },
   {
@@ -5824,9 +6167,10 @@
       "cli",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -5840,9 +6184,26 @@
       "cli",
       "npm"
     ],
+    "status": "listed",
+    "since": {
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
+    }
+  },
+  {
+    "id": "npm:sendhour",
+    "aliases": [],
+    "title": "sendhour",
+    "url": "https://npmx.dev/package/sendhour",
+    "description": "Schedule social media posts to YouTube, Instagram, Threads, Bluesky and TikTok (drafts) from the command line.",
+    "section": "tools",
+    "flags": [
+      "cli",
+      "npm"
+    ],
     "status": "candidate",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-28"
     }
   },
   {
@@ -5855,9 +6216,26 @@
     "flags": [
       "npm"
     ],
+    "status": "listed",
+    "since": {
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
+    }
+  },
+  {
+    "id": "npm:socialrows-bluesky-scraper-mcp",
+    "aliases": [],
+    "title": "socialrows-bluesky-scraper-mcp",
+    "url": "https://npmx.dev/package/socialrows-bluesky-scraper-mcp",
+    "description": "Bluesky Scraper MCP Server. Search Bluesky posts and read profiles, followers, likes and replies in Claude or Codex.",
+    "section": "tools",
+    "flags": [
+      "cli",
+      "npm"
+    ],
     "status": "candidate",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-28"
     }
   },
   {
@@ -5870,9 +6248,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -5886,9 +6265,26 @@
       "cli",
       "npm"
     ],
+    "status": "listed",
+    "since": {
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
+    }
+  },
+  {
+    "id": "npm:uplora",
+    "aliases": [],
+    "title": "uplora",
+    "url": "https://npmx.dev/package/uplora",
+    "description": "From the terminal: a home screen and step-by-step posts for people, JSON for scripts, CI and AI agents. Upload, draft, check, schedule and follow posts to…",
+    "section": "tools",
+    "flags": [
+      "cli",
+      "npm"
+    ],
     "status": "candidate",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-28"
     }
   },
   {
@@ -5902,9 +6298,10 @@
       "cli",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -6038,19 +6435,6 @@
     }
   },
   {
-    "id": "url:aturi.to",
-    "aliases": [],
-    "title": "Aturi",
-    "url": "https://aturi.to",
-    "description": "Switch clients, share universal links, browse any PDS.",
-    "section": "apps/productivity",
-    "flags": [],
-    "status": "listed",
-    "since": {
-      "listed": "2026-12-22"
-    }
-  },
-  {
     "id": "url:bsky.app/profile/atproto.com",
     "aliases": [],
     "title": "@atproto.com (Bluesky)",
@@ -6096,19 +6480,6 @@
     "url": "https://github.com/bluesky-social/atproto/discussions",
     "description": "Core protocol decisions and Q&A.",
     "section": "community",
-    "flags": [],
-    "status": "listed",
-    "since": {
-      "listed": "2026-12-22"
-    }
-  },
-  {
-    "id": "url:npmx.dev",
-    "aliases": [],
-    "title": "npmx",
-    "url": "https://npmx.dev",
-    "description": "A fast, modern browser for the npm registry. Search, browse, and explore packages with a modern interface.",
-    "section": "apps/developer",
     "flags": [],
     "status": "listed",
     "since": {
